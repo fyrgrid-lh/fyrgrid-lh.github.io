@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>Fyrgrid npm (Node.js) OSV Advisory Feed</title>
+  <link>https://fyrgrid-lh.github.io/advisories/npm.html</link>
+  <description>Daily npm (Node.js) vulnerability advisories from OSV.dev.</description>
+  <lastBuildDate>Thu, 24 Dec 2026 06:46:54 GMT</lastBuildDate>
+  <item>
+    <title>[npm] axios: GHSA-6746-99mh-37fc</title>
+    <link>https://osv.dev/vulnerability/GHSA-6746-99mh-37fc</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-6746-99mh-37fc</guid>
+    <pubDate>Tue, 22 Dec 2026 18:38:17 GMT</pubDate>
+    <description>axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup</description>
+  </item>
+  <item>
+    <title>[npm] vite: GHSA-p4f5-76q4-ffq7</title>
+    <link>https://osv.dev/vulnerability/GHSA-p4f5-76q4-ffq7</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-p4f5-76q4-ffq7</guid>
+    <pubDate>Wed, 16 Dec 2026 17:26:37 GMT</pubDate>
+    <description>Vite: Network-exposed development server permits remote code execution</description>
+  </item>
+  <item>
+    <title>[npm] axios: GHSA-26pv-57r2-4g6r</title>
+    <link>https://osv.dev/vulnerability/GHSA-26pv-57r2-4g6r</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-26pv-57r2-4g6r</guid>
+    <pubDate>Fri, 04 Dec 2026 03:30:59 GMT</pubDate>
+    <description>Axios: allowAbsoluteUrls bypass can redirect requests from a slash-only baseURL</description>
+  </item>
+  <item>
+    <title>[npm] vite: GHSA-qppr-rxr4-jjq2</title>
+    <link>https://osv.dev/vulnerability/GHSA-qppr-rxr4-jjq2</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-qppr-rxr4-jjq2</guid>
+    <pubDate>Tue, 01 Dec 2026 19:02:48 GMT</pubDate>
+    <description>Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker`</description>
+  </item>
+  <item>
+    <title>[npm] next: GHSA-f3mh-rxg3-f5g2</title>
+    <link>https://osv.dev/vulnerability/GHSA-f3mh-rxg3-f5g2</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-f3mh-rxg3-f5g2</guid>
+    <pubDate>Thu, 19 Nov 2026 22:23:21 GMT</pubDate>
+    <description>Next.js: HttpOnly cookie exposure through internal response header on Next.js Edge runtime routes</description>
+  </item>
+  <item>
+    <title>[npm] next: GHSA-7qx7-33qx-rqx2</title>
+    <link>https://osv.dev/vulnerability/GHSA-7qx7-33qx-rqx2</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-7qx7-33qx-rqx2</guid>
+    <pubDate>Thu, 19 Nov 2026 22:23:06 GMT</pubDate>
+    <description>Next.js: SVG rejection bypass in the image optimization</description>
+  </item>
+  <item>
+    <title>[npm] next: GHSA-pc58-hwjq-p385</title>
+    <link>https://osv.dev/vulnerability/GHSA-pc58-hwjq-p385</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-pc58-hwjq-p385</guid>
+    <pubDate>Thu, 19 Nov 2026 22:20:34 GMT</pubDate>
+    <description>Next.js: Cross-client response injection and disclosure in self-hosted Next.js applications forwarding fetched responses</description>
+  </item>
+  <item>
+    <title>[npm] next: GHSA-rhh4-g77r-r9qj</title>
+    <link>https://osv.dev/vulnerability/GHSA-rhh4-g77r-r9qj</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-rhh4-g77r-r9qj</guid>
+    <pubDate>Thu, 19 Nov 2026 22:20:11 GMT</pubDate>
+    <description>Next.js: Cross-user cache disclosure and poisoning in Next.js use cache with binary arguments</description>
+  </item>
+  <item>
+    <title>[npm] next: GHSA-vvgp-ww4w-46vf</title>
+    <link>https://osv.dev/vulnerability/GHSA-vvgp-ww4w-46vf</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-vvgp-ww4w-46vf</guid>
+    <pubDate>Thu, 19 Nov 2026 22:18:08 GMT</pubDate>
+    <description>Next.js: Cache poisoning of shared fallback shells in Cache Components via request-supplied placeholder route params</description>
+  </item>
+  <item>
+    <title>[npm] vite: GHSA-8g5g-mxqh-grgj</title>
+    <link>https://osv.dev/vulnerability/GHSA-8g5g-mxqh-grgj</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-8g5g-mxqh-grgj</guid>
+    <pubDate>Thu, 29 Oct 2026 16:39:56 GMT</pubDate>
+    <description>Vite: `server.fs.deny` bypassed with queries</description>
+  </item>
+  <item>
+    <title>[npm] vite: GHSA-9jrq-w75r-8gcw</title>
+    <link>https://osv.dev/vulnerability/GHSA-9jrq-w75r-8gcw</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-9jrq-w75r-8gcw</guid>
+    <pubDate>Wed, 21 Oct 2026 16:48:14 GMT</pubDate>
+    <description>Vite: Cross origin script execution through Vite custom middleware</description>
+  </item>
+  <item>
+    <title>[npm] vite: GHSA-rq7h-c2jc-7f22</title>
+    <link>https://osv.dev/vulnerability/GHSA-rq7h-c2jc-7f22</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-rq7h-c2jc-7f22</guid>
+    <pubDate>Wed, 21 Oct 2026 16:47:42 GMT</pubDate>
+    <description>Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine</description>
+  </item>
+  <item>
+    <title>[npm] axios: GHSA-j8rh-479h-cp32</title>
+    <link>https://osv.dev/vulnerability/GHSA-j8rh-479h-cp32</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-j8rh-479h-cp32</guid>
+    <pubDate>Wed, 30 Sep 2026 15:35:14 GMT</pubDate>
+    <description>Axios: Header Injection via Inherited headers After Minimal Interceptor</description>
+  </item>
+  <item>
+    <title>[npm] axios: GHSA-4hqw-qxg8-jxx2</title>
+    <link>https://osv.dev/vulnerability/GHSA-4hqw-qxg8-jxx2</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-4hqw-qxg8-jxx2</guid>
+    <pubDate>Wed, 30 Sep 2026 15:34:46 GMT</pubDate>
+    <description>Axios: Fetch Adapter Header Injection via Inherited FormData getHeaders</description>
+  </item>
+  <item>
+    <title>[npm] axios: GHSA-m8m8-qj5v-23w3</title>
+    <link>https://osv.dev/vulnerability/GHSA-m8m8-qj5v-23w3</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-m8m8-qj5v-23w3</guid>
+    <pubDate>Wed, 30 Sep 2026 15:32:51 GMT</pubDate>
+    <description>Axios: Node HTTP adapter prototype-pollution gadget allows request socket hijack via inherited createConnection</description>
+  </item>
+  <item>
+    <title>[npm] lodash: GHSA-r5fr-rjxr-66jc</title>
+    <link>https://osv.dev/vulnerability/GHSA-r5fr-rjxr-66jc</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-r5fr-rjxr-66jc</guid>
+    <pubDate>Wed, 01 Apr 2026 23:51:12 GMT</pubDate>
+    <description>lodash vulnerable to Code Injection via `_.template` imports key names</description>
+  </item>
+  <item>
+    <title>[npm] lodash: GHSA-f23m-r3pf-42rh</title>
+    <link>https://osv.dev/vulnerability/GHSA-f23m-r3pf-42rh</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-f23m-r3pf-42rh</guid>
+    <pubDate>Wed, 01 Apr 2026 23:50:27 GMT</pubDate>
+    <description>lodash vulnerable to prototype pollution via array-path bypass in `_.unset`, `_.omit`, and `_.pullAt</description>
+  </item>
+  <item>
+    <title>[npm] lodash: GHSA-xxjr-mmjv-4gpg</title>
+    <link>https://osv.dev/vulnerability/GHSA-xxjr-mmjv-4gpg</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-xxjr-mmjv-4gpg</guid>
+    <pubDate>Wed, 21 Jan 2026 23:01:22 GMT</pubDate>
+    <description>Lodash has Prototype Pollution Vulnerability in `_.unset`, `_.omit`, and `_.pullAt` functions</description>
+  </item>
+  <item>
+    <title>[npm] express: GHSA-cm5g-3pgc-8rg4</title>
+    <link>https://osv.dev/vulnerability/GHSA-cm5g-3pgc-8rg4</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-cm5g-3pgc-8rg4</guid>
+    <pubDate>Tue, 29 Oct 2024 18:30:37 GMT</pubDate>
+    <description>Express ressource injection</description>
+  </item>
+  <item>
+    <title>[npm] express: GHSA-jj78-5fmv-mv28</title>
+    <link>https://osv.dev/vulnerability/GHSA-jj78-5fmv-mv28</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-jj78-5fmv-mv28</guid>
+    <pubDate>Thu, 03 Oct 2024 21:31:05 GMT</pubDate>
+    <description>Express Open Redirect vulnerability</description>
+  </item>
+  <item>
+    <title>[npm] express: GHSA-qw6h-vgh9-j6wx</title>
+    <link>https://osv.dev/vulnerability/GHSA-qw6h-vgh9-j6wx</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-qw6h-vgh9-j6wx</guid>
+    <pubDate>Tue, 10 Sep 2024 19:41:04 GMT</pubDate>
+    <description>express vulnerable to XSS via response.redirect()</description>
+  </item>
+  <item>
+    <title>[npm] express: GHSA-rv95-896h-c2vc</title>
+    <link>https://osv.dev/vulnerability/GHSA-rv95-896h-c2vc</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-rv95-896h-c2vc</guid>
+    <pubDate>Mon, 25 Mar 2024 19:40:26 GMT</pubDate>
+    <description>Express.js Open Redirect in malformed URLs</description>
+  </item>
+  <item>
+    <title>[npm] lodash: GHSA-29mw-wpgm-hmr9</title>
+    <link>https://osv.dev/vulnerability/GHSA-29mw-wpgm-hmr9</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-29mw-wpgm-hmr9</guid>
+    <pubDate>Thu, 06 Jan 2022 20:30:46 GMT</pubDate>
+    <description>Regular Expression Denial of Service (ReDoS) in lodash</description>
+  </item>
+  <item>
+    <title>[npm] lodash: GHSA-35jh-r3h4-6jhm</title>
+    <link>https://osv.dev/vulnerability/GHSA-35jh-r3h4-6jhm</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-35jh-r3h4-6jhm</guid>
+    <pubDate>Thu, 06 May 2021 16:05:51 GMT</pubDate>
+    <description>Command Injection in lodash</description>
+  </item>
+  <item>
+    <title>[npm] express: GHSA-gpvr-g6gh-9mc2</title>
+    <link>https://osv.dev/vulnerability/GHSA-gpvr-g6gh-9mc2</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-gpvr-g6gh-9mc2</guid>
+    <pubDate>Tue, 23 Oct 2018 17:22:54 GMT</pubDate>
+    <description>No Charset in Content-Type Header in express</description>
+  </item>
+</channel></rss>

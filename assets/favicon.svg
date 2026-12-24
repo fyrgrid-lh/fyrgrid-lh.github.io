@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Fyrgrid">
+  <defs>
+    <linearGradient id="fg-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#fg-bg)"/>
+  <g fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.35">
+    <line x1="16" y1="0" x2="16" y2="64"/>
+    <line x1="32" y1="0" x2="32" y2="64"/>
+    <line x1="48" y1="0" x2="48" y2="64"/>
+    <line x1="0" y1="16" x2="64" y2="16"/>
+    <line x1="0" y1="32" x2="64" y2="32"/>
+    <line x1="0" y1="48" x2="64" y2="48"/>
+  </g>
+  <!-- Stylized lighthouse beacon ("fyr") -->
+  <path d="M32 10 L38 22 H26 Z" fill="#f8fafc"/>
+  <rect x="27" y="23" width="10" height="7" rx="1.5" fill="#38bdf8"/>
+  <path d="M25 32 H39 L43 54 H21 Z" fill="#f8fafc"/>
+  <path d="M12 25 L23 26.5 M52 25 L41 26.5" stroke="#bae6fd" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <title>Cargo (Rust) Daily OSV Security Advisories — Fyrgrid</title>
+  <meta name="description" content="Latest published OSV.dev advisories for popular Cargo (Rust) packages." />
+  <link rel="alternate" type="application/rss+xml" title="Cargo (Rust) Daily OSV Security Advisories" href="../rss-cargo.xml" />
+  <link rel="stylesheet" href="../assets/style.css" />
+</head><body><div class="wrap">
+  <header><a class="brand" href="../">FYRGRID</a><nav>
+    <a href="../">Home</a>
+    <a href="index.html">All</a>
+    <a href="npm.html">npm</a>
+    <a href="pypi.html">PyPI</a>
+    <a href="go.html">Go</a>
+    <a href="cargo.html">Cargo</a>
+    <a href="../rss-cargo.xml">RSS</a>
+  </nav></header>
+  <span class="tag">Updated Automatically Daily · OSV.dev Live Data</span>
+  <h1>Cargo (Rust) Daily OSV Security Advisories</h1>
+  <p class="lead">Latest published OSV.dev advisories for popular Cargo (Rust) packages. Last refreshed: <code>2026-12-24T06:46:54.364Z</code> · <a href="../rss-cargo.xml">Subscribe via RSS</a>.</p>
+  <section class="tool"><table>
+    <thead><tr><th>Published</th><th>Ecosystem</th><th>Package</th><th>Advisory</th><th>Summary</th></tr></thead>
+    <tbody><tr>
+      <td><code>2026-10-23</code></td>
+      <td><span class="tag">crates.io</span></td>
+      <td><code>tokio</code></td>
+      <td><a href="https://osv.dev/vulnerability/GHSA-5wjr-9356-4wc8" rel="noopener noreferrer" target="_blank">GHSA-5wjr-9356-4wc8</a></td>
+      <td>Tokio: Race condition in `tokio::time::Interval`</td>
+    </tr>
+<tr>
+      <td><code>2026-10-21</code></td>
+      <td><span class="tag">crates.io</span></td>
+      <td><code>tokio</code></td>
+      <td><a href="https://osv.dev/vulnerability/RUSTSEC-2026-0384" rel="noopener noreferrer" target="_blank">RUSTSEC-2026-0384</a></td>
+      <td>Race condition in `tokio::time::Interval` on Tokio v1.54.0</td>
+    </tr>
+<tr>
+      <td><code>2026-10-13</code></td>
+      <td><span class="tag">crates.io</span></td>
+      <td><code>tokio</code></td>
+      <td><a href="https://osv.dev/vulnerability/RUSTSEC-2026-0386" rel="noopener noreferrer" target="_blank">RUSTSEC-2026-0386</a></td>
+      <td>`AsyncFd::new` and related constructors violate I/O safety</td>
+    </tr>
+<tr>
+      <td><code>2026-05-19</code></td>
+      <td><span class="tag">crates.io</span></td>
+      <td><code>openssl</code></td>
+      <td><a href="https://osv.dev/vulnerability/GHSA-phqj-4mhp-q6mq" rel="noopener noreferrer" target="_blank">GHSA-phqj-4mhp-q6mq</a></td>
+      <td>rust-openssl: Potential out-of-bounds write in `CipherCtxRef::cipher_update_inplace` for AES-KW-PAD ciphers</td>
+    </tr>
+<tr>
+      <td><code>2026-05-16</code></td>
+      <td><span class="tag">crates.io</span></td>
+      <td><code>openssl</code></td>
+      <td><a href="https://osv.dev/vulnerability/RUSTSEC-2026-0477" rel="noopener noreferrer" target="_blank">RUSTSEC-2026-0477</a></td>
+      <td>Buffer overflow with AES key wrap with padding in `cipher_update_inplace`</td>
+    </tr>
+<tr>
+      <td><code>2026-05-07</code></td>
+      <td><span class="tag">crates.io</span></td>
+      <td><code>openssl</code></td>
+      <td><a href="https://osv.dev/vulnerability/GHSA-xv59-967r-8726" rel="noopener noreferrer" target="_blank">GHSA-xv59-967r-8726</a></td>
+      <td>rust-openssl vulnerable to heap buffer overflow when encrypting with AES key-wrap-with-padding</td>
+    </tr>
+<tr>
+      <td><code>2026-05-05</code></td>
+      <td><span class="tag">crates.io</span></td>
+      <td><code>openssl</code></td>
+      <td><a href="https://osv.dev/vulnerability/GHSA-xp3w-r5p5-63rr" rel="noopener noreferrer" target="_blank">GHSA-xp3w-r5p5-63rr</a></td>
+      <td>rust-openssl has undefined behavior in X509Ref::ocsp_responders for certificates with non-UTF-8 OCSP URLs</td>
+    </tr>
+<tr>
+      <td><code>2026-05-04</code></td>
+      <td><span class="tag">crates.io</span></td>
+      <td><code>openssl</code></td>
+      <td><a href="https://osv.dev/vulnerability/RUSTSEC-2026-0474" rel="noopener noreferrer" target="_blank">RUSTSEC-2026-0474</a></td>
+      <td>`X509Ref::ocsp_responders` can produce a `&amp;str` that is not valid UTF-8</td>
+    </tr>
+<tr>
+      <td><code>2025-04-07</code></td>
+      <td><span class="tag">crates.io</span></td>
+      <td><code>tokio</code></td>
+      <td><a href="https://osv.dev/vulnerability/GHSA-rr8g-9fpq-6wmg" rel="noopener noreferrer" target="_blank">GHSA-rr8g-9fpq-6wmg</a></td>
+      <td>Tokio broadcast channel calls clone in parallel, but does not require `Sync`</td>
+    </tr>
+<tr>
+      <td><code>2025-04-07</code></td>
+      <td><span class="tag">crates.io</span></td>
+      <td><code>tokio</code></td>
+      <td><a href="https://osv.dev/vulnerability/RUSTSEC-2025-0023" rel="noopener noreferrer" target="_blank">RUSTSEC-2025-0023</a></td>
+      <td>Broadcast channel calls clone in parallel, but does not require `Sync`</td>
+    </tr></tbody>
+  </table></section>
+  <div class="cta-strip">
+    <div><strong>Get automated Slack / Discord / Teams alerts when a new CVE hits your shipped releases</strong><div style="color:var(--muted);font-size:.9rem">Use <code>fyrgrid-lh/sbom-watch@v1</code> — free PR diffs &amp; 1 watched release.</div></div>
+    <a class="btn" href="https://fyrgrid-sbom-watch.fyrgrid.workers.dev/setup" rel="noopener noreferrer">Free Setup &rarr;</a>
+  </div>
+  <footer><span>&copy; 2026 Fyrgrid · Data source: OSV.dev</span><span><a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></span></footer>
+</div></body></html>

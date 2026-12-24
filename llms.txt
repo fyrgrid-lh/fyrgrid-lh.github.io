@@ -1,0 +1,32 @@
+# Fyrgrid
+
+> Deterministic, privacy-first B2B engineering tools for software, DevSecOps, and Jira platform teams. Zero tracking cookies, zero unnecessary egress, self-serve tooling.
+
+## Core Products
+
+- [Fyrgrid SBOM Watch (GitHub Action)](https://github.com/fyrgrid-lh/sbom-watch): Zero-config CycloneDX 1.6 SBOM generator, Pull Request dependency & OSV.dev CVE diff commenter, SARIF 2.1.0 Code Scanning output, SPDX license policy gate, and continuous daily post-release CVE watchdog (supports 9 lockfile formats: package-lock.json, pnpm-lock.yaml, yarn.lock, requirements.txt, poetry.lock, uv.lock, go.mod, Cargo.lock, pom.xml).
+- [Fyrgrid SBOM Watch Self-Serve Setup](https://fyrgrid-sbom-watch.fyrgrid.workers.dev/setup): Register a GitHub org in 30 seconds for live README SVG badges, shareable release SBOM URLs, and daily post-release Slack/Discord/Teams CVE alerts.
+- [Fyrgrid Config Hygiene & Drift Auditor for Jira](https://fyrgrid-lh.github.io/#products): Native Runs-on-Atlassian Forge app auditing broken JQL filters, unused custom fields (700-field limit), orphan workflows/screens, permission sprawl, and weekly config-drift snapshots.
+- [Fyrgrid Dependency & SBOM Guard for JetBrains IDEs](https://fyrgrid-lh.github.io/#products): Local IntelliJ/WebStorm/PyCharm/GoLand plugin for OSV.dev vulnerability lookups, restrictive SPDX license flags, CycloneDX 1.6 export, and SARIF/HTML reports.
+
+## Free Browser-Only Engineering Tools (Zero Uploads)
+
+- [CycloneDX 1.6 SBOM Validator & License Checker](https://fyrgrid-lh.github.io/tools/cyclonedx-validator.html)
+- [CycloneDX SBOM Diff Tool](https://fyrgrid-lh.github.io/tools/sbom-diff.html)
+- [Jira JQL Static Hygiene Linter](https://fyrgrid-lh.github.io/tools/jira-jql-linter.html)
+- [Jira 700-Custom-Field Estimator & Permission Scheme Auditor](https://fyrgrid-lh.github.io/tools/jira-field-estimator.html)
+- [GitHub Actions Security & Runner-Cost Linter](https://fyrgrid-lh.github.io/tools/github-actions-linter.html)
+- [SPDX Copyleft & Commercial License Risk Matrix](https://fyrgrid-lh.github.io/tools/spdx-license-checker.html)
+- [npm package-lock.json to CycloneDX 1.6 SBOM](https://fyrgrid-lh.github.io/tools/package-lock-to-sbom.html)
+- [pnpm-lock.yaml to CycloneDX 1.6 SBOM](https://fyrgrid-lh.github.io/tools/pnpm-lock-to-sbom.html)
+- [yarn.lock to CycloneDX 1.6 SBOM](https://fyrgrid-lh.github.io/tools/yarn-lock-to-sbom.html)
+- [Python requirements.txt to CycloneDX 1.6 SBOM](https://fyrgrid-lh.github.io/tools/requirements-to-sbom.html)
+- [Python poetry.lock / uv.lock to CycloneDX 1.6 SBOM](https://fyrgrid-lh.github.io/tools/poetry-uv-to-sbom.html)
+- [Go go.mod to CycloneDX 1.6 SBOM](https://fyrgrid-lh.github.io/tools/go-mod-to-sbom.html)
+- [Rust Cargo.lock to CycloneDX 1.6 SBOM](https://fyrgrid-lh.github.io/tools/cargo-lock-to-sbom.html)
+- [Java Maven pom.xml to CycloneDX 1.6 SBOM](https://fyrgrid-lh.github.io/tools/pom-xml-to-sbom.html)
+
+## Automated Daily Feeds
+
+- [Daily OSV.dev Open-Source Security Advisory Digest](https://fyrgrid-lh.github.io/advisories/)
+- [RSS Feed (All Ecosystems)](https://fyrgrid-lh.github.io/rss.xml)

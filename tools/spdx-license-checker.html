@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <title>SPDX Copyleft &amp; Commercial License Risk Matrix — Fyrgrid</title>
+  <meta name="description" content="Compare open-source SPDX licenses (MIT, Apache-2.0, MPL-2.0, LGPL-3.0, GPL-3.0, AGPL-3.0, SSPL-1.0) for SaaS and commercial risk — technical reference only." />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SPDX License Risk Matrix","applicationCategory":"DeveloperApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+</head><body><div class="wrap">
+  <header><a class="brand" href="../">FYRGRID</a><nav><a href="../">Home</a><a href="cyclonedx-validator.html">Validator</a><a href="github-actions-linter.html">Actions Linter</a><a href="../advisories/">OSV Feed</a></nav></header>
+  <span class="tag">Open-Source Governance · Technical Reference</span>
+  <h1>SPDX License &amp; Copyleft Risk Matrix</h1>
+  <p class="lead">Quick engineering reference for evaluating common SPDX identifiers before shipping commercial software or SaaS. <em>(Not legal advice — verify edge cases with qualified counsel.)</em></p>
+  <section class="tool"><div id="matrix"></div></section>
+  <div class="cta-strip"><div><strong>Block denied SPDX licenses automatically in GitHub Actions</strong><div style="color:var(--muted);font-size:.9rem">Set <code>deny-licenses: 'AGPL-3.0,SSPL-1.0'</code> in <code>fyrgrid-lh/sbom-watch@v1</code>.</div></div><a class="btn" href="https://github.com/fyrgrid-lh/sbom-watch" rel="noopener noreferrer">View Action &rarr;</a></div>
+  <footer><span>&copy; 2026 Fyrgrid</span><span><a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></span></footer>
+</div><script src="../assets/sbom-core.js"></script><script>
+const rows=Object.entries(FyrgridCore.SPDX_MATRIX).map(([id,m])=>`<tr><td><code>${FyrgridCore.esc(id)}</code></td><td><span class="pill pill-${m.risk==='low'?'ok':m.risk==='medium'?'warn':'bad'}">${m.risk.toUpperCase()}</span></td><td>${FyrgridCore.esc(m.copyleft)}</td><td>${FyrgridCore.esc(m.commercial)}</td><td>${FyrgridCore.esc(m.notes)}</td></tr>`).join('');
+document.getElementById('matrix').innerHTML='<table><thead><tr><th>SPDX ID</th><th>SaaS Risk</th><th>Copyleft</th><th>Commercial Use</th><th>Engineering Summary</th></tr></thead><tbody>'+rows+'</tbody></table>';
+</script></body></html>

@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
-<channel>
+<rss version="2.0"><channel>
   <title>Fyrgrid Daily Open-Source Advisory Digest (OSV.dev)</title>
   <link>https://fyrgrid-lh.github.io/advisories/</link>
   <description>Automated daily vulnerability advisories across npm, PyPI, Go, and Rust from OSV.dev.</description>
@@ -62,6 +61,20 @@
     <description>Django’s truncatechars_html and Truncator.chars() are vulnerable to cross-site scripting in HTML attributes</description>
   </item>
   <item>
+    <title>[PyPI] django: GHSA-863v-qwvv-xg3r</title>
+    <link>https://osv.dev/vulnerability/GHSA-863v-qwvv-xg3r</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-863v-qwvv-xg3r</guid>
+    <pubDate>Wed, 02 Dec 2026 15:32:18 GMT</pubDate>
+    <description>Django admin changelist allows staff users to enumerate model values via reverse-relation lookups</description>
+  </item>
+  <item>
+    <title>[PyPI] django: GHSA-c7wh-8726-4mmj</title>
+    <link>https://osv.dev/vulnerability/GHSA-c7wh-8726-4mmj</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-c7wh-8726-4mmj</guid>
+    <pubDate>Wed, 02 Dec 2026 15:32:18 GMT</pubDate>
+    <description>Django vulnerable to SQL injection in range and in lookups involving percent signs</description>
+  </item>
+  <item>
     <title>[npm] vite: GHSA-qppr-rxr4-jjq2</title>
     <link>https://osv.dev/vulnerability/GHSA-qppr-rxr4-jjq2</link>
     <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-qppr-rxr4-jjq2</guid>
@@ -90,6 +103,20 @@
     <description>Next.js: Cross-client response injection and disclosure in self-hosted Next.js applications forwarding fetched responses</description>
   </item>
   <item>
+    <title>[npm] next: GHSA-rhh4-g77r-r9qj</title>
+    <link>https://osv.dev/vulnerability/GHSA-rhh4-g77r-r9qj</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-rhh4-g77r-r9qj</guid>
+    <pubDate>Thu, 19 Nov 2026 22:20:11 GMT</pubDate>
+    <description>Next.js: Cross-user cache disclosure and poisoning in Next.js use cache with binary arguments</description>
+  </item>
+  <item>
+    <title>[npm] next: GHSA-vvgp-ww4w-46vf</title>
+    <link>https://osv.dev/vulnerability/GHSA-vvgp-ww4w-46vf</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-vvgp-ww4w-46vf</guid>
+    <pubDate>Thu, 19 Nov 2026 22:18:08 GMT</pubDate>
+    <description>Next.js: Cache poisoning of shared fallback shells in Cache Components via request-supplied placeholder route params</description>
+  </item>
+  <item>
     <title>[npm] vite: GHSA-8g5g-mxqh-grgj</title>
     <link>https://osv.dev/vulnerability/GHSA-8g5g-mxqh-grgj</link>
     <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-8g5g-mxqh-grgj</guid>
@@ -104,11 +131,32 @@
     <description>Avoid quadratic complexity when coalescing text nodes in html in golang.org/x/net</description>
   </item>
   <item>
+    <title>[Go] golang.org/x/net: GO-2026-6866</title>
+    <link>https://osv.dev/vulnerability/GO-2026-6866</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GO-2026-6866</guid>
+    <pubDate>Tue, 27 Oct 2026 21:16:18 GMT</pubDate>
+    <description>Check all ancestor namespace transitions when rendering raw text in html in golang.org/x/net</description>
+  </item>
+  <item>
     <title>[crates.io] tokio: GHSA-5wjr-9356-4wc8</title>
     <link>https://osv.dev/vulnerability/GHSA-5wjr-9356-4wc8</link>
     <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-5wjr-9356-4wc8</guid>
     <pubDate>Fri, 23 Oct 2026 20:54:00 GMT</pubDate>
     <description>Tokio: Race condition in `tokio::time::Interval`</description>
+  </item>
+  <item>
+    <title>[npm] vite: GHSA-9jrq-w75r-8gcw</title>
+    <link>https://osv.dev/vulnerability/GHSA-9jrq-w75r-8gcw</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-9jrq-w75r-8gcw</guid>
+    <pubDate>Wed, 21 Oct 2026 16:48:14 GMT</pubDate>
+    <description>Vite: Cross origin script execution through Vite custom middleware</description>
+  </item>
+  <item>
+    <title>[npm] vite: GHSA-rq7h-c2jc-7f22</title>
+    <link>https://osv.dev/vulnerability/GHSA-rq7h-c2jc-7f22</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-rq7h-c2jc-7f22</guid>
+    <pubDate>Wed, 21 Oct 2026 16:47:42 GMT</pubDate>
+    <description>Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine</description>
   </item>
   <item>
     <title>[crates.io] tokio: RUSTSEC-2026-0384</title>
@@ -123,6 +171,13 @@
     <guid isPermaLink="true">https://osv.dev/vulnerability/RUSTSEC-2026-0386</guid>
     <pubDate>Tue, 13 Oct 2026 12:00:00 GMT</pubDate>
     <description>`AsyncFd::new` and related constructors violate I/O safety</description>
+  </item>
+  <item>
+    <title>[Go] golang.org/x/net: GO-2026-6603</title>
+    <link>https://osv.dev/vulnerability/GO-2026-6603</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GO-2026-6603</guid>
+    <pubDate>Thu, 08 Oct 2026 22:31:09 GMT</pubDate>
+    <description>HTTP/2 server memory exhaustion due to Trailer headers in net/http</description>
   </item>
   <item>
     <title>[PyPI] urllib3: PYSEC-2026-4176</title>
@@ -153,6 +208,34 @@
     <description>Axios: Header Injection via Inherited headers After Minimal Interceptor</description>
   </item>
   <item>
+    <title>[npm] axios: GHSA-4hqw-qxg8-jxx2</title>
+    <link>https://osv.dev/vulnerability/GHSA-4hqw-qxg8-jxx2</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-4hqw-qxg8-jxx2</guid>
+    <pubDate>Wed, 30 Sep 2026 15:34:46 GMT</pubDate>
+    <description>Axios: Fetch Adapter Header Injection via Inherited FormData getHeaders</description>
+  </item>
+  <item>
+    <title>[npm] axios: GHSA-m8m8-qj5v-23w3</title>
+    <link>https://osv.dev/vulnerability/GHSA-m8m8-qj5v-23w3</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-m8m8-qj5v-23w3</guid>
+    <pubDate>Wed, 30 Sep 2026 15:32:51 GMT</pubDate>
+    <description>Axios: Node HTTP adapter prototype-pollution gadget allows request socket hijack via inherited createConnection</description>
+  </item>
+  <item>
+    <title>[PyPI] urllib3: GHSA-gh4c-6fx4-qh6g</title>
+    <link>https://osv.dev/vulnerability/GHSA-gh4c-6fx4-qh6g</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-gh4c-6fx4-qh6g</guid>
+    <pubDate>Wed, 30 Sep 2026 15:00:38 GMT</pubDate>
+    <description>urllib3: Chunked Deflate streaming can enter an infinite loop</description>
+  </item>
+  <item>
+    <title>[PyPI] urllib3: GHSA-vxq7-64xx-v4gw</title>
+    <link>https://osv.dev/vulnerability/GHSA-vxq7-64xx-v4gw</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-vxq7-64xx-v4gw</guid>
+    <pubDate>Wed, 30 Sep 2026 14:46:18 GMT</pubDate>
+    <description>urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory</description>
+  </item>
+  <item>
     <title>[Go] golang.org/x/crypto: GO-2026-6354</title>
     <link>https://osv.dev/vulnerability/GO-2026-6354</link>
     <guid isPermaLink="true">https://osv.dev/vulnerability/GO-2026-6354</guid>
@@ -166,54 +249,4 @@
     <pubDate>Wed, 02 Sep 2026 19:12:04 GMT</pubDate>
     <description>Prevent DoS on deadlocked established channel in golang.org/x/crypto/ssh</description>
   </item>
-  <item>
-    <title>[Go] golang.org/x/crypto: GO-2026-6303</title>
-    <link>https://osv.dev/vulnerability/GO-2026-6303</link>
-    <guid isPermaLink="true">https://osv.dev/vulnerability/GO-2026-6303</guid>
-    <pubDate>Fri, 28 Aug 2026 14:47:45 GMT</pubDate>
-    <description>Source-address critical option not enforced for non-public-key auth callbacks in golang.org/x/crypto/ssh</description>
-  </item>
-  <item>
-    <title>[PyPI] cryptography: PYSEC-2026-3554</title>
-    <link>https://osv.dev/vulnerability/PYSEC-2026-3554</link>
-    <guid isPermaLink="true">https://osv.dev/vulnerability/PYSEC-2026-3554</guid>
-    <pubDate>Tue, 04 Aug 2026 11:34:48 GMT</pubDate>
-    <description>python-cryptography verifier accepts wildcard DNS names allowing escape from permittedSubtrees</description>
-  </item>
-  <item>
-    <title>[PyPI] cryptography: PYSEC-2026-3553</title>
-    <link>https://osv.dev/vulnerability/PYSEC-2026-3553</link>
-    <guid isPermaLink="true">https://osv.dev/vulnerability/PYSEC-2026-3553</guid>
-    <pubDate>Tue, 04 Aug 2026 11:34:47 GMT</pubDate>
-    <description>python-cryptography: Duplicate self-signed intermediates can cause exponential path-building</description>
-  </item>
-  <item>
-    <title>[PyPI] cryptography: PYSEC-2026-3552</title>
-    <link>https://osv.dev/vulnerability/PYSEC-2026-3552</link>
-    <guid isPermaLink="true">https://osv.dev/vulnerability/PYSEC-2026-3552</guid>
-    <pubDate>Tue, 04 Aug 2026 11:34:47 GMT</pubDate>
-    <description>cryptography: PKCS#7 EnvelopedData decryption exposes a Bleichenbacher oracle through distinguishable errors and timing</description>
-  </item>
-  <item>
-    <title>[PyPI] requests: PYSEC-2026-1872</title>
-    <link>https://osv.dev/vulnerability/PYSEC-2026-1872</link>
-    <guid isPermaLink="true">https://osv.dev/vulnerability/PYSEC-2026-1872</guid>
-    <pubDate>Tue, 07 Jul 2026 16:02:54 GMT</pubDate>
-    <description>Requests vulnerable to .netrc credentials leak via malicious URLs</description>
-  </item>
-  <item>
-    <title>[PyPI] requests: PYSEC-2026-1873</title>
-    <link>https://osv.dev/vulnerability/PYSEC-2026-1873</link>
-    <guid isPermaLink="true">https://osv.dev/vulnerability/PYSEC-2026-1873</guid>
-    <pubDate>Tue, 07 Jul 2026 11:45:42 GMT</pubDate>
-    <description>Requests `Session` object does not verify requests after making first request with verify=False</description>
-  </item>
-  <item>
-    <title>[crates.io] openssl: GHSA-phqj-4mhp-q6mq</title>
-    <link>https://osv.dev/vulnerability/GHSA-phqj-4mhp-q6mq</link>
-    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-phqj-4mhp-q6mq</guid>
-    <pubDate>Tue, 19 May 2026 19:50:11 GMT</pubDate>
-    <description>rust-openssl: Potential out-of-bounds write in `CipherCtxRef::cipher_update_inplace` for AES-KW-PAD ciphers</description>
-  </item>
-</channel>
-</rss>
+</channel></rss>

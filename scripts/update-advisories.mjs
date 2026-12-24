@@ -1,7 +1,6 @@
 import * as fs from 'fs';
 import * as path from 'path';
 
-// High-signal foundational OSS packages tracked daily via official OSV.dev API
 const WATCHED_PACKAGES = [
   { ecosystem: 'npm', name: 'express' },
   { ecosystem: 'npm', name: 'next' },
@@ -18,6 +17,13 @@ const WATCHED_PACKAGES = [
   { ecosystem: 'Go', name: 'github.com/gin-gonic/gin' },
   { ecosystem: 'crates.io', name: 'openssl' },
   { ecosystem: 'crates.io', name: 'tokio' },
+];
+
+const ECOSYSTEM_PAGES = [
+  { slug: 'npm', label: 'npm (Node.js)', match: 'npm' },
+  { slug: 'pypi', label: 'PyPI (Python)', match: 'PyPI' },
+  { slug: 'go', label: 'Go Modules', match: 'Go' },
+  { slug: 'cargo', label: 'Cargo (Rust)', match: 'crates.io' },
 ];
 
 function esc(s) {
@@ -42,7 +48,7 @@ async function fetchRecentAdvisories() {
       const vulns = (data.vulns || [])
         .filter((v) => v.published)
         .sort((a, b) => b.published.localeCompare(a.published))
-        .slice(0, 3);
+        .slice(0, 5);
       for (const v of vulns) {
         all.push({
           id: v.id,
@@ -50,27 +56,19 @@ async function fetchRecentAdvisories() {
           pkg: pkg.name,
           published: v.published,
           summary: v.summary || 'Open-source vulnerability advisory',
-          severity: v.database_specific?.severity || 'INFO',
           url: `https://osv.dev/vulnerability/${encodeURIComponent(v.id)}`,
         });
       }
     } catch {
-      // Skip transient package error
+      // Skip transient error
     }
   }
   const dedup = new Map();
   for (const item of all) dedup.set(item.id, item);
-  return Array.from(dedup.values())
-    .sort((a, b) => b.published.localeCompare(a.published))
-    .slice(0, 30);
+  return Array.from(dedup.values()).sort((a, b) => b.published.localeCompare(a.published));
 }
 
-async function main() {
-  const items = await fetchRecentAdvisories();
-  const updatedAt = new Date().toISOString();
-
-  fs.mkdirSync(path.resolve('advisories'), { recursive: true });
-
+function renderHtml(title, description, items, updatedAt, rssHref) {
   const rows = items
     .map(
       (i) => `<tr>
@@ -83,48 +81,40 @@ async function main() {
     )
     .join('\n');
 
-  const html = `<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Daily Open-Source CVE &amp; OSV.dev Advisory Digest — Fyrgrid</title>
-  <meta name="description" content="Automated daily OSV.dev security advisory digest across npm, PyPI, Go, and Rust (Cargo) ecosystems with RSS feed." />
-  <link rel="alternate" type="application/rss+xml" title="Fyrgrid Daily OSV Advisory Feed" href="../rss.xml" />
+  return `<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <title>${esc(title)} — Fyrgrid</title>
+  <meta name="description" content="${esc(description)}" />
+  <link rel="alternate" type="application/rss+xml" title="${esc(title)}" href="${esc(rssHref)}" />
   <link rel="stylesheet" href="../assets/style.css" />
-</head>
-<body>
-  <div class="wrap">
-    <header>
-      <a class="brand" href="../">FYRGRID</a>
-      <nav>
-        <a href="../">Home</a>
-        <a href="../tools/cyclonedx-validator.html">Validator</a>
-        <a href="../tools/sbom-diff.html">SBOM Diff</a>
-        <a href="../tools/jira-jql-linter.html">Jira JQL Linter</a>
-        <a href="../rss.xml">RSS Feed</a>
-      </nav>
-    </header>
-    <span class="tag">Updated Automatically Daily · OSV.dev Live Data</span>
-    <h1>Daily Open-Source Security Advisory Digest</h1>
-    <p class="lead">Latest published advisories across core npm, PyPI, Go, and Rust dependencies. Last refreshed: <code>${esc(updatedAt)}</code> · <a href="../rss.xml">Subscribe via RSS</a>.</p>
-    <section class="tool">
-      <table>
-        <thead><tr><th>Published</th><th>Ecosystem</th><th>Package</th><th>Advisory</th><th>Summary</th></tr></thead>
-        <tbody>${rows || '<tr><td colspan="5">No advisories fetched in this run.</td></tr>'}</tbody>
-      </table>
-    </section>
-    <div class="cta-strip">
-      <div><strong>Know automatically if a newly disclosed CVE affects your shipped releases</strong><div style="color:var(--muted);font-size:.9rem">Add <code>fyrgrid-lh/sbom-watch@v1</code> to GitHub Actions — free for PR diffs &amp; 1 watched release.</div></div>
-      <a class="btn" href="https://github.com/fyrgrid-lh/sbom-watch" rel="noopener noreferrer">Automate Alerts &rarr;</a>
-    </div>
-    <footer><span>&copy; 2026 Fyrgrid · Data source: OSV.dev</span><span><a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></span></footer>
+</head><body><div class="wrap">
+  <header><a class="brand" href="../">FYRGRID</a><nav>
+    <a href="../">Home</a>
+    <a href="index.html">All</a>
+    <a href="npm.html">npm</a>
+    <a href="pypi.html">PyPI</a>
+    <a href="go.html">Go</a>
+    <a href="cargo.html">Cargo</a>
+    <a href="${esc(rssHref)}">RSS</a>
+  </nav></header>
+  <span class="tag">Updated Automatically Daily · OSV.dev Live Data</span>
+  <h1>${esc(title)}</h1>
+  <p class="lead">${esc(description)} Last refreshed: <code>${esc(updatedAt)}</code> · <a href="${esc(rssHref)}">Subscribe via RSS</a>.</p>
+  <section class="tool"><table>
+    <thead><tr><th>Published</th><th>Ecosystem</th><th>Package</th><th>Advisory</th><th>Summary</th></tr></thead>
+    <tbody>${rows || '<tr><td colspan="5">No advisories fetched in this run.</td></tr>'}</tbody>
+  </table></section>
+  <div class="cta-strip">
+    <div><strong>Get automated Slack / Discord / Teams alerts when a new CVE hits your shipped releases</strong><div style="color:var(--muted);font-size:.9rem">Use <code>fyrgrid-lh/sbom-watch@v1</code> — free PR diffs &amp; 1 watched release.</div></div>
+    <a class="btn" href="https://fyrgrid-sbom-watch.fyrgrid.workers.dev/setup" rel="noopener noreferrer">Free Setup &rarr;</a>
   </div>
-</body>
-</html>`;
+  <footer><span>&copy; 2026 Fyrgrid · Data source: OSV.dev</span><span><a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></span></footer>
+</div></body></html>`;
+}
 
-  fs.writeFileSync(path.resolve('advisories/index.html'), html, 'utf8');
-
+function renderRss(title, link, description, items, updatedAt) {
   const rssItems = items
     .map(
       (i) => `  <item>
@@ -136,20 +126,72 @@ async function main() {
   </item>`,
     )
     .join('\n');
-
-  const rss = `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
-<channel>
-  <title>Fyrgrid Daily Open-Source Advisory Digest (OSV.dev)</title>
-  <link>https://fyrgrid-lh.github.io/advisories/</link>
-  <description>Automated daily vulnerability advisories across npm, PyPI, Go, and Rust from OSV.dev.</description>
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>${esc(title)}</title>
+  <link>${esc(link)}</link>
+  <description>${esc(description)}</description>
   <lastBuildDate>${new Date(updatedAt).toUTCString()}</lastBuildDate>
 ${rssItems}
-</channel>
-</rss>`;
+</channel></rss>`;
+}
 
-  fs.writeFileSync(path.resolve('rss.xml'), rss, 'utf8');
-  console.log(`Updated advisories/index.html and rss.xml with ${items.length} advisories.`);
+async function main() {
+  const all = await fetchRecentAdvisories();
+  const updatedAt = new Date().toISOString();
+  fs.mkdirSync(path.resolve('advisories'), { recursive: true });
+
+  const topAll = all.slice(0, 35);
+  fs.writeFileSync(
+    path.resolve('advisories/index.html'),
+    renderHtml(
+      'Daily Open-Source Security Advisory Digest',
+      'Latest published OSV.dev advisories across npm, PyPI, Go, and Rust (Cargo).',
+      topAll,
+      updatedAt,
+      '../rss.xml',
+    ),
+    'utf8',
+  );
+  fs.writeFileSync(
+    path.resolve('rss.xml'),
+    renderRss(
+      'Fyrgrid Daily Open-Source Advisory Digest (OSV.dev)',
+      'https://fyrgrid-lh.github.io/advisories/',
+      'Automated daily vulnerability advisories across npm, PyPI, Go, and Rust from OSV.dev.',
+      topAll,
+      updatedAt,
+    ),
+    'utf8',
+  );
+
+  for (const eco of ECOSYSTEM_PAGES) {
+    const subset = all.filter((i) => i.ecosystem === eco.match).slice(0, 25);
+    fs.writeFileSync(
+      path.resolve(`advisories/${eco.slug}.html`),
+      renderHtml(
+        `${eco.label} Daily OSV Security Advisories`,
+        `Latest published OSV.dev advisories for popular ${eco.label} packages.`,
+        subset,
+        updatedAt,
+        `../rss-${eco.slug}.xml`,
+      ),
+      'utf8',
+    );
+    fs.writeFileSync(
+      path.resolve(`rss-${eco.slug}.xml`),
+      renderRss(
+        `Fyrgrid ${eco.label} OSV Advisory Feed`,
+        `https://fyrgrid-lh.github.io/advisories/${eco.slug}.html`,
+        `Daily ${eco.label} vulnerability advisories from OSV.dev.`,
+        subset,
+        updatedAt,
+      ),
+      'utf8',
+    );
+  }
+
+  console.log(`Generated main + 4 ecosystem advisory pages and RSS feeds (${all.length} total advisories).`);
 }
 
 main().catch((err) => {

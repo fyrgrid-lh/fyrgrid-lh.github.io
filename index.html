@@ -3,60 +3,44 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Fyrgrid — Deterministic B2B Engineering Tools &amp; Free CycloneDX SBOM Inspector</title>
-  <meta name="description" content="Deterministic, privacy-first B2B engineering tools: Free browser-side CycloneDX 1.6 SBOM & OSV.dev CVE inspector, GitHub SBOM Watch Action, Jira Config Hygiene Auditor, and JetBrains SBOM Guard." />
-  <style>
-    :root{--bg:#0b1120;--panel:#111827;--border:#1f2937;--text:#f8fafc;--muted:#94a3b8;--accent:#38bdf8;--accent-bg:#0284c7;--ok:#22c55e;--warn:#f59e0b;--bad:#ef4444}
-    *{box-sizing:border-box}
-    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
-    .wrap{max-width:1020px;margin:0 auto;padding:2.5rem 1.25rem}
-    header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;border-bottom:1px solid var(--border);padding-bottom:1.25rem;margin-bottom:2rem}
-    .brand{font-weight:800;font-size:1.25rem;letter-spacing:.04em}
-    nav a{color:var(--muted);text-decoration:none;margin-left:1.25rem;font-size:.92rem}
-    nav a:hover{color:var(--text)}
-    h1{font-size:2.1rem;line-height:1.2;margin:0 0 .75rem}
-    .lead{color:var(--muted);max-width:720px;margin:0 0 2rem}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.25rem;margin-bottom:2.5rem}
-    .card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:1.4rem;display:flex;flex-direction:column;justify-content:space-between}
-    .card h3{margin:0 0 .4rem;font-size:1.1rem}
-    .card p{color:var(--muted);font-size:.92rem;margin:0 0 1rem}
-    .tag{display:inline-block;font-size:.75rem;padding:.15rem .55rem;border-radius:999px;background:#1e293b;color:var(--accent);margin-bottom:.6rem;width:fit-content}
-    .btn{display:inline-block;background:var(--accent-bg);color:#fff;text-decoration:none;padding:.55rem 1rem;border-radius:8px;font-weight:600;font-size:.9rem;border:0;cursor:pointer}
-    .btn.sec{background:#1f2937;color:var(--text)}
-    .tool{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:1.5rem;margin-bottom:2.5rem}
-    textarea{width:100%;min-height:140px;background:#020617;color:#e2e8f0;border:1px solid #334155;border-radius:8px;padding:.75rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.85rem}
-    select{background:#020617;color:var(--text);border:1px solid #334155;border-radius:8px;padding:.5rem .75rem}
-    .controls{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center;margin:.85rem 0}
-    table{width:100%;border-collapse:collapse;margin-top:1rem;font-size:.88rem}
-    th,td{text-align:left;padding:.55rem;border-bottom:1px solid var(--border)}
-    footer{border-top:1px solid var(--border);padding-top:1.25rem;color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.75rem}
-    footer a{color:var(--muted)}
-  </style>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <title>Fyrgrid — Deterministic B2B Engineering Tools &amp; 14 Free SBOM / DevSecOps Utilities</title>
+  <meta name="description" content="Deterministic, privacy-first B2B engineering tools: 14 free browser-only CycloneDX 1.6 SBOM, OSV.dev CVE, SPDX, GitHub Actions &amp; Jira JQL utilities, plus Fyrgrid SBOM Watch." />
+  <meta property="og:title" content="Fyrgrid — Deterministic B2B Engineering Guardrails" />
+  <meta property="og:description" content="14 free browser-only developer tools, daily OSV.dev advisory feeds, GitHub SBOM Watch Action, Jira Config Hygiene Auditor, and JetBrains SBOM Guard." />
+  <meta property="og:image" content="https://fyrgrid-lh.github.io/assets/og-card.svg" />
+  <meta property="og:url" content="https://fyrgrid-lh.github.io/" />
+  <link rel="alternate" type="application/rss+xml" title="Fyrgrid Daily OSV Advisory Feed" href="rss.xml" />
+  <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
   <div class="wrap">
     <header>
-      <div class="brand">FYRGRID</div>
+      <a class="brand" href="./">FYRGRID</a>
       <nav>
-        <a href="#inspector">SBOM Inspector</a>
-        <a href="#tools">Free Tools</a>
+        <a href="#products">Products</a>
+        <a href="#tools">14 Free Tools</a>
         <a href="advisories/">Daily OSV Feed</a>
+        <a href="https://fyrgrid-sbom-watch.fyrgrid.workers.dev/setup" rel="noopener noreferrer">Setup Portal</a>
         <a href="https://github.com/fyrgrid-lh" rel="noopener noreferrer">GitHub</a>
-        <a href="privacy.html">Privacy</a>
       </nav>
     </header>
 
     <h1>Deterministic Engineering Hygiene &amp; Supply-Chain Guardrails</h1>
-    <p class="lead">Built for international software and platform teams. Zero tracking cookies, zero unnecessary external egress, and transparent self-serve pricing.</p>
+    <p class="lead">Built for international software, DevSecOps, and Jira platform teams. Zero tracking cookies, zero unnecessary external egress, and transparent self-serve pricing.</p>
 
     <section id="products" class="grid">
       <article class="card">
         <div>
           <span class="tag">GitHub Marketplace + Cloudflare</span>
           <h3>Fyrgrid SBOM Watch</h3>
-          <p>Zero-config CycloneDX 1.6 PR dependency &amp; OSV.dev CVE diffs in GitHub Actions, plus automated daily post-release CVE watchdogs for shipped software releases.</p>
+          <p>Zero-config CycloneDX 1.6 PR diffs (9 lockfiles), SARIF 2.1.0 Code Scanning, SPDX license gates, and automated daily post-release CVE watchdogs.</p>
+          <p><a href="https://fyrgrid-sbom-watch.fyrgrid.workers.dev/r/fyrgrid-lh/sbom-watch/v1.1.0" rel="noopener noreferrer"><img src="https://fyrgrid-sbom-watch.fyrgrid.workers.dev/badge/fyrgrid-lh/sbom-watch.svg" alt="Live SBOM Watch badge" /></a></p>
         </div>
-        <a class="btn" href="https://github.com/fyrgrid-lh/sbom-watch" rel="noopener noreferrer">Get GitHub Action &rarr;</a>
+        <div class="controls" style="margin:0">
+          <a class="btn" href="https://fyrgrid-sbom-watch.fyrgrid.workers.dev/setup" rel="noopener noreferrer">Free 30s Setup &rarr;</a>
+          <a class="btn sec" href="https://github.com/fyrgrid-lh/sbom-watch" rel="noopener noreferrer">GitHub</a>
+        </div>
       </article>
 
       <article class="card">
@@ -65,175 +49,51 @@
           <h3>Config Hygiene &amp; Drift Auditor for Jira</h3>
           <p>Catches broken JQL filters, unused custom fields near the 700-field limit, orphan workflows/screens, permission sprawl, and weekly config-drift snapshots — 100% inside Atlassian Cloud.</p>
         </div>
-        <span class="btn sec">Atlassian Marketplace (Launching)</span>
+        <span class="btn sec">Atlassian Marketplace (Submission Ready)</span>
       </article>
 
       <article class="card">
         <div>
           <span class="tag">JetBrains IDEs · Local JVM</span>
           <h3>Dependency &amp; SBOM Guard</h3>
-          <p>Real-time local OSV.dev vulnerability lookups, restrictive SPDX license checks, CycloneDX 1.6 export, and 1-click CI setup inside IntelliJ, WebStorm, PyCharm &amp; GoLand.</p>
+          <p>Local OSV.dev CVE lookups across 9 lockfile formats, restrictive SPDX license flags, CycloneDX 1.6 + SARIF/HTML exports, and 1-click CI setup inside JetBrains IDEs.</p>
         </div>
-        <span class="btn sec">JetBrains Marketplace (Launching)</span>
+        <span class="btn sec">JetBrains Marketplace (Submission Ready)</span>
       </article>
     </section>
 
-    <section id="inspector" class="tool">
-      <h2 style="margin:0 0 .35rem">Free Browser-Only CycloneDX 1.6 &amp; OSV.dev Inspector</h2>
-      <p style="color:var(--muted);margin:0 0 1rem;font-size:.92rem">Parses your lockfile 100% locally in your browser (nothing uploaded to Fyrgrid servers) and optionally queries the public OSV.dev API for known advisories.</p>
-      <div class="controls">
-        <label for="fmt">Lockfile Format:</label>
-        <select id="fmt">
-          <option value="requirements">requirements.txt (PyPI)</option>
-          <option value="gomod">go.mod (Go)</option>
-          <option value="cargo">Cargo.lock (Rust)</option>
-          <option value="npm">package-lock.json (npm)</option>
-        </select>
-        <button class="btn" id="scanBtn">Parse &amp; Scan OSV.dev</button>
-        <button class="btn sec" id="dlBtn" disabled>Download CycloneDX 1.6 JSON</button>
+    <section id="tools" style="margin-bottom:2.5rem">
+      <h2 style="margin:0 0 1rem">14 Free Browser-Only Engineering Utilities (Zero Uploads)</h2>
+      <div class="grid">
+        <a class="card" style="text-decoration:none;color:inherit" href="tools/cyclonedx-validator.html"><div><span class="tag">CycloneDX 1.6</span><h3>SBOM Validator &amp; License Checker</h3><p>Validate JSON schema, detect missing purls, and flag GPL/AGPL/SSPL risks.</p></div></a>
+        <a class="card" style="text-decoration:none;color:inherit" href="tools/sbom-diff.html"><div><span class="tag">PR Diff</span><h3>Interactive SBOM Diff Tool</h3><p>Compare baseline vs release SBOMs with 1-click Markdown PR summary copy.</p></div></a>
+        <a class="card" style="text-decoration:none;color:inherit" href="tools/spdx-license-checker.html"><div><span class="tag">Governance</span><h3>SPDX License Risk Matrix</h3><p>Compare MIT, Apache-2.0, MPL-2.0, LGPL, GPL, AGPL &amp; SSPL for SaaS risk.</p></div></a>
+        <a class="card" style="text-decoration:none;color:inherit" href="tools/github-actions-linter.html"><div><span class="tag">DevSecOps</span><h3>GitHub Actions Security &amp; Cost Linter</h3><p>Catch pwn requests, script injection, unpinned tags, missing timeouts &amp; macOS costs.</p></div></a>
+        <a class="card" style="text-decoration:none;color:inherit" href="tools/jira-jql-linter.html"><div><span class="tag">Jira Cloud Admin</span><h3>Jira JQL Static Hygiene Linter</h3><p>Catch hardcoded <code>cf[...]</code> IDs, AND/OR precedence traps &amp; unscoped queries.</p></div></a>
+        <a class="card" style="text-decoration:none;color:inherit" href="tools/jira-field-estimator.html"><div><span class="tag">Jira Cloud Admin</span><h3>Jira 700-Field Limit Estimator</h3><p>Track custom field growth runway before hitting Jira Cloud's 700-field threshold.</p></div></a>
+        <a class="card" style="text-decoration:none;color:inherit" href="tools/package-lock-to-sbom.html"><div><span class="tag">Node.js</span><h3>npm package-lock.json &rarr; SBOM</h3><p>Convert npm v2/v3 lockfiles to CycloneDX 1.6 &amp; scan OSV.dev locally.</p></div></a>
+        <a class="card" style="text-decoration:none;color:inherit" href="tools/pnpm-lock-to-sbom.html"><div><span class="tag">Node.js</span><h3>pnpm-lock.yaml &rarr; SBOM</h3><p>Convert pnpm v6–v9 lockfiles to CycloneDX 1.6 &amp; scan OSV.dev locally.</p></div></a>
+        <a class="card" style="text-decoration:none;color:inherit" href="tools/yarn-lock-to-sbom.html"><div><span class="tag">Node.js</span><h3>yarn.lock &rarr; SBOM</h3><p>Convert Yarn Classic &amp; Berry lockfiles to CycloneDX 1.6 &amp; scan OSV.dev.</p></div></a>
+        <a class="card" style="text-decoration:none;color:inherit" href="tools/requirements-to-sbom.html"><div><span class="tag">Python</span><h3>requirements.txt &rarr; SBOM</h3><p>Convert pinned PyPI dependencies to CycloneDX 1.6 &amp; scan OSV.dev.</p></div></a>
+        <a class="card" style="text-decoration:none;color:inherit" href="tools/poetry-uv-to-sbom.html"><div><span class="tag">Python</span><h3>poetry.lock / uv.lock &rarr; SBOM</h3><p>Convert TOML Python lockfiles to CycloneDX 1.6 &amp; scan OSV.dev.</p></div></a>
+        <a class="card" style="text-decoration:none;color:inherit" href="tools/go-mod-to-sbom.html"><div><span class="tag">Go</span><h3>go.mod &rarr; SBOM</h3><p>Convert Go modules to CycloneDX 1.6 &amp; scan OSV.dev locally.</p></div></a>
+        <a class="card" style="text-decoration:none;color:inherit" href="tools/cargo-lock-to-sbom.html"><div><span class="tag">Rust</span><h3>Cargo.lock &rarr; SBOM</h3><p>Convert Rust Cargo lockfiles to CycloneDX 1.6 &amp; scan OSV.dev locally.</p></div></a>
+        <a class="card" style="text-decoration:none;color:inherit" href="tools/pom-xml-to-sbom.html"><div><span class="tag">Java / Maven</span><h3>pom.xml &rarr; SBOM</h3><p>Convert Maven POM dependencies to CycloneDX 1.6 &amp; scan OSV.dev locally.</p></div></a>
       </div>
-      <textarea id="input" placeholder="Paste requirements.txt, go.mod, Cargo.lock, or package-lock.json here...&#10;&#10;Example:&#10;requests==2.30.0&#10;flask==3.0.0"></textarea>
-      <div id="status" style="margin-top:.75rem;font-size:.9rem;color:var(--muted)"></div>
-      <div id="results"></div>
     </section>
 
-    <section id="tools" style="margin-bottom:2.25rem">
-      <h2 style="margin:0 0 1rem">Free Browser-Side Engineering Utilities</h2>
-      <div class="grid">
-        <a class="card" style="text-decoration:none;color:inherit" href="tools/cyclonedx-validator.html">
-          <div><span class="tag">CycloneDX 1.6</span><h3>SBOM Validator &amp; License Checker</h3><p>Validate JSON schema, detect missing purls, and flag GPL/AGPL/SSPL risks.</p></div>
-        </a>
-        <a class="card" style="text-decoration:none;color:inherit" href="tools/sbom-diff.html">
-          <div><span class="tag">PR Diff</span><h3>Interactive SBOM Diff Tool</h3><p>Compare baseline vs release SBOMs with 1-click Markdown PR summary copy.</p></div>
-        </a>
-        <a class="card" style="text-decoration:none;color:inherit" href="tools/jira-jql-linter.html">
-          <div><span class="tag">Jira Cloud Admin</span><h3>Jira JQL Static Hygiene Linter</h3><p>Catch hardcoded <code>cf[...]</code> IDs, AND/OR precedence traps, and unscoped queries.</p></div>
-        </a>
-        <a class="card" style="text-decoration:none;color:inherit" href="tools/package-lock-to-sbom.html">
-          <div><span class="tag">Node.js</span><h3>npm package-lock.json &rarr; SBOM</h3><p>Convert npm lockfiles to CycloneDX 1.6 &amp; scan OSV.dev locally.</p></div>
-        </a>
-        <a class="card" style="text-decoration:none;color:inherit" href="tools/requirements-to-sbom.html">
-          <div><span class="tag">Python</span><h3>requirements.txt &rarr; SBOM</h3><p>Convert pinned PyPI dependencies to CycloneDX 1.6 &amp; scan OSV.dev.</p></div>
-        </a>
-        <a class="card" style="text-decoration:none;color:inherit" href="tools/go-mod-to-sbom.html">
-          <div><span class="tag">Go</span><h3>go.mod &rarr; SBOM</h3><p>Convert Go modules to CycloneDX 1.6 &amp; scan OSV.dev locally.</p></div>
-        </a>
+    <div class="cta-strip">
+      <div>
+        <strong>Daily Open-Source Security Advisory Digests (OSV.dev)</strong>
+        <div style="color:var(--muted);font-size:.9rem">Auto-updated daily at 06:00 UTC: <a href="advisories/npm.html">npm</a> · <a href="advisories/pypi.html">PyPI</a> · <a href="advisories/go.html">Go</a> · <a href="advisories/cargo.html">Cargo</a> · <a href="rss.xml">RSS</a></div>
       </div>
-    </section>
+      <a class="btn" href="advisories/">Browse Advisories &rarr;</a>
+    </div>
 
     <footer>
       <span>&copy; 2026 Fyrgrid · Technical engineering tooling (not legal advice) · Zero tracking cookies</span>
-      <span><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · Contact: support@fyrgrid.dev</span>
+      <span><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="llms.txt">llms.txt</a> · support@fyrgrid.dev</span>
     </footer>
   </div>
-
-  <script>
-    let lastBom = null;
-
-    function parseDeps(fmt, raw) {
-      const deps = new Map();
-      if (fmt === 'requirements') {
-        for (const l of raw.split(/\r?\n/)) {
-          const clean = l.split('#')[0].trim();
-          const m = /^([A-Za-z0-9._-]+)(?:\[[^\]]+\])?\s*==\s*([A-Za-z0-9._+-]+)/.exec(clean);
-          if (m) {
-            const purl = `pkg:pypi/${encodeURIComponent(m[1].toLowerCase())}@${encodeURIComponent(m[2])}`;
-            deps.set(purl, { name: m[1], version: m[2], purl });
-          }
-        }
-      } else if (fmt === 'gomod') {
-        let inBlock = false;
-        for (const l of raw.split(/\r?\n/)) {
-          const c = l.split('//')[0].trim();
-          if (c.startsWith('require (')) { inBlock = true; continue; }
-          if (inBlock && c === ')') { inBlock = false; continue; }
-          const t = c.startsWith('require ') ? c.slice(8).trim() : (inBlock ? c : '');
-          const m = /^([^\s]+)\s+(v[0-9][^\s]*)/.exec(t);
-          if (m) {
-            const purl = `pkg:golang/${m[1]}@${encodeURIComponent(m[2])}`;
-            deps.set(purl, { name: m[1], version: m[2], purl });
-          }
-        }
-      } else if (fmt === 'cargo') {
-        for (const blk of raw.split('[[package]]').slice(1)) {
-          const n = /^name\s*=\s*"([^"]+)"/m.exec(blk);
-          const v = /^version\s*=\s*"([^"]+)"/m.exec(blk);
-          if (n && v) {
-            const purl = `pkg:cargo/${encodeURIComponent(n[1])}@${encodeURIComponent(v[1])}`;
-            deps.set(purl, { name: n[1], version: v[1], purl });
-          }
-        }
-      } else if (fmt === 'npm') {
-        const json = JSON.parse(raw);
-        for (const [k, meta] of Object.entries(json.packages || {})) {
-          if (!k || !meta.version) continue;
-          const idx = k.lastIndexOf('node_modules/');
-          if (idx === -1) continue;
-          const name = meta.name || k.slice(idx + 13);
-          const purl = name.startsWith('@') && name.includes('/')
-            ? `pkg:npm/${encodeURIComponent(name.split('/')[0])}/${encodeURIComponent(name.split('/')[1])}@${encodeURIComponent(meta.version)}`
-            : `pkg:npm/${encodeURIComponent(name)}@${encodeURIComponent(meta.version)}`;
-          deps.set(purl, { name, version: meta.version, purl });
-        }
-      }
-      return Array.from(deps.values());
-    }
-
-    function esc(s) {
-      return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-    }
-
-    document.getElementById('scanBtn').addEventListener('click', async () => {
-      const status = document.getElementById('status');
-      const results = document.getElementById('results');
-      const fmt = document.getElementById('fmt').value;
-      const raw = document.getElementById('input').value.trim();
-      if (!raw) { status.textContent = 'Paste a lockfile above first.'; return; }
-
-      try {
-        const deps = parseDeps(fmt, raw);
-        lastBom = {
-          bomFormat: 'CycloneDX',
-          specVersion: '1.6',
-          version: 1,
-          metadata: { timestamp: new Date().toISOString(), tools: [{ vendor: 'Fyrgrid', name: 'Fyrgrid Web Inspector', version: '1.0.0' }] },
-          components: deps.map(d => ({ type: 'library', 'bom-ref': d.purl, name: d.name, version: d.version, purl: d.purl }))
-        };
-        document.getElementById('dlBtn').disabled = deps.length === 0;
-        status.textContent = `Parsed ${deps.length} components. Querying OSV.dev...`;
-
-        const resp = await fetch('https://api.osv.dev/v1/querybatch', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ queries: deps.slice(0, 500).map(d => ({ package: { purl: d.purl } })) })
-        });
-        const data = await resp.json();
-        const matches = [];
-        (data.results || []).forEach((r, i) => {
-          (r.vulns || []).forEach(v => matches.push({ dep: deps[i], id: v.id }));
-        });
-
-        status.textContent = `Done: ${deps.length} components parsed · ${matches.length} OSV advisory match(es).`;
-        if (matches.length === 0) {
-          results.innerHTML = '<p style="color:#22c55e;font-weight:600">No known OSV advisories matched.</p>';
-        } else {
-          results.innerHTML = '<table><thead><tr><th>Advisory</th><th>Package</th><th>Version</th></tr></thead><tbody>' +
-            matches.map(m => `<tr><td><a style="color:#38bdf8" target="_blank" rel="noopener noreferrer" href="https://osv.dev/vulnerability/${encodeURIComponent(m.id)}">${esc(m.id)}</a></td><td><code>${esc(m.dep.name)}</code></td><td>${esc(m.dep.version)}</td></tr>`).join('') +
-            '</tbody></table>';
-        }
-      } catch (err) {
-        status.textContent = 'Error: ' + err.message;
-      }
-    });
-
-    document.getElementById('dlBtn').addEventListener('click', () => {
-      if (!lastBom) return;
-      const blob = new Blob([JSON.stringify(lastBom, null, 2)], { type: 'application/json' });
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(blob);
-      a.download = 'sbom.cdx.json';
-      a.click();
-    });
-  </script>
 </body>
 </html>

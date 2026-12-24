@@ -17,9 +17,9 @@ jobs:
         with:
           node-version: '22'
       - run: node scripts/update-advisories.mjs
-      - name: Commit & push updated digest if changed
+      - name: Commit & push updated digests if changed
         run: |
           git config user.name "Fyrgrid Bot"
           git config user.email "support@fyrgrid.dev"
-          git add advisories/index.html rss.xml
-          git diff --cached --quiet || (git commit -m "chore(advisories): daily OSV.dev digest update" && git push)
+          git add advisories/ rss*.xml
+          git diff --cached --quiet || (git commit -m "chore(advisories): daily OSV.dev ecosystem digest update" && git push)

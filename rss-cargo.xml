@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>Fyrgrid Cargo (Rust) OSV Advisory Feed</title>
+  <link>https://fyrgrid-lh.github.io/advisories/cargo.html</link>
+  <description>Daily Cargo (Rust) vulnerability advisories from OSV.dev.</description>
+  <lastBuildDate>Thu, 24 Dec 2026 06:46:54 GMT</lastBuildDate>
+  <item>
+    <title>[crates.io] tokio: GHSA-5wjr-9356-4wc8</title>
+    <link>https://osv.dev/vulnerability/GHSA-5wjr-9356-4wc8</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-5wjr-9356-4wc8</guid>
+    <pubDate>Fri, 23 Oct 2026 20:54:00 GMT</pubDate>
+    <description>Tokio: Race condition in `tokio::time::Interval`</description>
+  </item>
+  <item>
+    <title>[crates.io] tokio: RUSTSEC-2026-0384</title>
+    <link>https://osv.dev/vulnerability/RUSTSEC-2026-0384</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/RUSTSEC-2026-0384</guid>
+    <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
+    <description>Race condition in `tokio::time::Interval` on Tokio v1.54.0</description>
+  </item>
+  <item>
+    <title>[crates.io] tokio: RUSTSEC-2026-0386</title>
+    <link>https://osv.dev/vulnerability/RUSTSEC-2026-0386</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/RUSTSEC-2026-0386</guid>
+    <pubDate>Tue, 13 Oct 2026 12:00:00 GMT</pubDate>
+    <description>`AsyncFd::new` and related constructors violate I/O safety</description>
+  </item>
+  <item>
+    <title>[crates.io] openssl: GHSA-phqj-4mhp-q6mq</title>
+    <link>https://osv.dev/vulnerability/GHSA-phqj-4mhp-q6mq</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-phqj-4mhp-q6mq</guid>
+    <pubDate>Tue, 19 May 2026 19:50:11 GMT</pubDate>
+    <description>rust-openssl: Potential out-of-bounds write in `CipherCtxRef::cipher_update_inplace` for AES-KW-PAD ciphers</description>
+  </item>
+  <item>
+    <title>[crates.io] openssl: RUSTSEC-2026-0477</title>
+    <link>https://osv.dev/vulnerability/RUSTSEC-2026-0477</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/RUSTSEC-2026-0477</guid>
+    <pubDate>Sat, 16 May 2026 12:00:00 GMT</pubDate>
+    <description>Buffer overflow with AES key wrap with padding in `cipher_update_inplace`</description>
+  </item>
+  <item>
+    <title>[crates.io] openssl: GHSA-xv59-967r-8726</title>
+    <link>https://osv.dev/vulnerability/GHSA-xv59-967r-8726</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-xv59-967r-8726</guid>
+    <pubDate>Thu, 07 May 2026 22:33:51 GMT</pubDate>
+    <description>rust-openssl vulnerable to heap buffer overflow when encrypting with AES key-wrap-with-padding</description>
+  </item>
+  <item>
+    <title>[crates.io] openssl: GHSA-xp3w-r5p5-63rr</title>
+    <link>https://osv.dev/vulnerability/GHSA-xp3w-r5p5-63rr</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-xp3w-r5p5-63rr</guid>
+    <pubDate>Tue, 05 May 2026 21:46:38 GMT</pubDate>
+    <description>rust-openssl has undefined behavior in X509Ref::ocsp_responders for certificates with non-UTF-8 OCSP URLs</description>
+  </item>
+  <item>
+    <title>[crates.io] openssl: RUSTSEC-2026-0474</title>
+    <link>https://osv.dev/vulnerability/RUSTSEC-2026-0474</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/RUSTSEC-2026-0474</guid>
+    <pubDate>Mon, 04 May 2026 12:00:00 GMT</pubDate>
+    <description>`X509Ref::ocsp_responders` can produce a `&amp;str` that is not valid UTF-8</description>
+  </item>
+  <item>
+    <title>[crates.io] tokio: GHSA-rr8g-9fpq-6wmg</title>
+    <link>https://osv.dev/vulnerability/GHSA-rr8g-9fpq-6wmg</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-rr8g-9fpq-6wmg</guid>
+    <pubDate>Mon, 07 Apr 2025 21:12:50 GMT</pubDate>
+    <description>Tokio broadcast channel calls clone in parallel, but does not require `Sync`</description>
+  </item>
+  <item>
+    <title>[crates.io] tokio: RUSTSEC-2025-0023</title>
+    <link>https://osv.dev/vulnerability/RUSTSEC-2025-0023</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/RUSTSEC-2025-0023</guid>
+    <pubDate>Mon, 07 Apr 2025 12:00:00 GMT</pubDate>
+    <description>Broadcast channel calls clone in parallel, but does not require `Sync`</description>
+  </item>
+</channel></rss>

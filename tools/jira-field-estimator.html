@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <title>Jira Cloud 700 Custom Field Limit Estimator &amp; Audit Checklist — Fyrgrid</title>
+  <meta name="description" content="Estimate proximity to Jira Cloud's 700 custom field limit, project months until saturation, and generate an undo-safe Jira configuration cleanup checklist." />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Jira 700 Custom Field Limit Estimator","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+</head><body><div class="wrap">
+  <header><a class="brand" href="../">FYRGRID</a><nav><a href="../">Home</a><a href="jira-jql-linter.html">Jira JQL Linter</a><a href="cyclonedx-validator.html">SBOM Validator</a><a href="../advisories/">OSV Feed</a></nav></header>
+  <span class="tag">Jira Cloud Admin Utility</span>
+  <h1>Jira 700 Custom Field Limit Estimator</h1>
+  <p class="lead">Enter your current active custom field count and monthly field growth to see your Jira Cloud guardrail status and projected runway before hitting the 700-field threshold.</p>
+  <section class="tool">
+    <div class="two-col">
+      <div><label><strong>Active Custom Fields</strong></label><input id="current" type="number" min="0" value="480" style="width:100%;padding:.65rem;background:#020617;border:1px solid #334155;border-radius:8px;color:#fff;margin-top:.35rem" /></div>
+      <div><label><strong>New Fields Added / Month</strong></label><input id="rate" type="number" min="0" value="12" style="width:100%;padding:.65rem;background:#020617;border:1px solid #334155;border-radius:8px;color:#fff;margin-top:.35rem" /></div>
+    </div>
+    <div class="controls"><button class="btn" id="calcBtn">Calculate Runway</button></div>
+    <div id="out"></div>
+  </section>
+  <div class="cta-strip"><div><strong>Automate Jira cleanup, broken JQL detection &amp; weekly config-drift snapshots</strong><div style="color:var(--muted);font-size:.9rem"><strong>Fyrgrid Config Hygiene &amp; Drift Auditor</strong> runs 100% natively on Atlassian Forge (free for 1–10 users).</div></div><a class="btn" href="../#products">Learn More &rarr;</a></div>
+  <footer><span>&copy; 2026 Fyrgrid</span><span><a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></span></footer>
+</div><script>
+document.getElementById('calcBtn').addEventListener('click',()=>{
+  const cur=Math.max(0,Number(document.getElementById('current').value)||0);
+  const rate=Math.max(0,Number(document.getElementById('rate').value)||0);
+  const pct=Math.round((cur/700)*100);
+  const remaining=Math.max(0,700-cur);
+  const months=rate>0?(remaining/rate).toFixed(1):'∞';
+  const cls=pct>=90?'bad':pct>=70?'warn':'ok';
+  const label=pct>=90?'CRITICAL':pct>=70?'WARNING':'HEALTHY';
+  document.getElementById('out').innerHTML=`<p><span class="pill pill-${cls}">${label}</span> <strong>${cur} / 700</strong> fields used (<strong>${pct}%</strong>) · <strong>${remaining}</strong> remaining · Projected runway: <strong>${months} months</strong></p>`;
+});
+</script></body></html>
