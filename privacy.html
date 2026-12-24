@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Privacy Policy — Fyrgrid</title>
+  <style>body{font-family:system-ui,-apple-system,sans-serif;max-width:780px;margin:2.5rem auto;padding:0 1.25rem;line-height:1.65;color:#0f172a}a{color:#0284c7}</style>
+</head>
+<body>
+  <p><a href="./">&larr; Back to Fyrgrid</a></p>
+  <h1>Privacy Policy</h1>
+  <p><strong>Effective Date:</strong> December 24, 2026</p>
+  <p>Fyrgrid builds minimal-data, privacy-first developer and platform administration software operated from Sweden in compliance with the EU General Data Protection Regulation (GDPR).</p>
+  <h2>1. Data Minimization &amp; Zero Tracking</h2>
+  <ul>
+    <li><strong>Website (fyrgrid-lh.github.io):</strong> Uses zero analytics cookies and zero third-party ad trackers. The browser SBOM inspector parses lockfiles locally in your browser; optional OSV.dev queries go directly from your browser to <code>api.osv.dev</code>.</li>
+    <li><strong>Fyrgrid Config Hygiene &amp; Drift Auditor (Atlassian Forge):</strong> Runs 100% natively on Atlassian Cloud with zero external network egress. Only Jira configuration metadata (field/workflow/screen/scheme IDs, names, hashes, and audit summaries) is stored inside Atlassian Forge KVS. No issue content or customer PII is stored or transmitted outside Atlassian.</li>
+    <li><strong>Fyrgrid SBOM Watch (GitHub Action &amp; Watchdog):</strong> Stores only repository identifiers, CycloneDX SBOM JSON, alert webhook URLs, hashed API keys, and billing subscription IDs required to deliver vulnerability alerts.</li>
+    <li><strong>Fyrgrid Dependency &amp; SBOM Guard (JetBrains Plugin):</strong> Executes locally inside your IDE with zero telemetry.</li>
+  </ul>
+  <h2>2. Billing &amp; Merchants of Record</h2>
+  <p>Paid subscriptions are processed by our Merchants of Record (Atlassian Marketplace, Polar.sh, or JetBrains Marketplace), who handle payment processing, invoicing, and global VAT/sales tax compliance under their respective privacy policies.</p>
+  <h2>3. Your GDPR Rights &amp; Contact</h2>
+  <p>You may request access, correction, export, or deletion of any stored organization configuration data at any time by contacting <code>support@fyrgrid.dev</code>.</p>
+</body>
+</html>

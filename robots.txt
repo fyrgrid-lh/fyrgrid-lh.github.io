@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fyrgrid-lh.github.io/sitemap.xml
