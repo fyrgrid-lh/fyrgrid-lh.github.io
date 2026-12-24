@@ -4,7 +4,7 @@
   <title>Fyrgrid Daily Open-Source Advisory Digest (OSV.dev)</title>
   <link>https://fyrgrid-lh.github.io/advisories/</link>
   <description>Automated daily vulnerability advisories across npm, PyPI, Go, and Rust from OSV.dev.</description>
-  <lastBuildDate>Thu, 24 Dec 2026 05:53:56 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 06:37:50 GMT</lastBuildDate>
   <item>
     <title>[npm] axios: GHSA-6746-99mh-37fc</title>
     <link>https://osv.dev/vulnerability/GHSA-6746-99mh-37fc</link>
