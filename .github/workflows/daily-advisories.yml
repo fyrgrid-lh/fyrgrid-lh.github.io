@@ -1,0 +1,25 @@
+name: Daily OSV Advisory Digest & RSS Update
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-advisories:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/update-advisories.mjs
+      - name: Commit & push updated digest if changed
+        run: |
+          git config user.name "Fyrgrid Bot"
+          git config user.email "support@fyrgrid.dev"
+          git add advisories/index.html rss.xml
+          git diff --cached --quiet || (git commit -m "chore(advisories): daily OSV.dev digest update" && git push)

@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://fyrgrid-lh.github.io/</loc></url>
+  <url><loc>https://fyrgrid-lh.github.io/tools/cyclonedx-validator.html</loc></url>
+  <url><loc>https://fyrgrid-lh.github.io/tools/sbom-diff.html</loc></url>
+  <url><loc>https://fyrgrid-lh.github.io/tools/jira-jql-linter.html</loc></url>
+  <url><loc>https://fyrgrid-lh.github.io/tools/package-lock-to-sbom.html</loc></url>
+  <url><loc>https://fyrgrid-lh.github.io/tools/requirements-to-sbom.html</loc></url>
+  <url><loc>https://fyrgrid-lh.github.io/tools/go-mod-to-sbom.html</loc></url>
+  <url><loc>https://fyrgrid-lh.github.io/advisories/</loc></url>
   <url><loc>https://fyrgrid-lh.github.io/privacy.html</loc></url>
   <url><loc>https://fyrgrid-lh.github.io/terms.html</loc></url>
 </urlset>

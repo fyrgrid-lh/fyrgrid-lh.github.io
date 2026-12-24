@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>Fyrgrid Daily Open-Source Advisory Digest (OSV.dev)</title>
+  <link>https://fyrgrid-lh.github.io/advisories/</link>
+  <description>Automated daily vulnerability advisories across npm, PyPI, Go, and Rust from OSV.dev.</description>
+  <lastBuildDate>Thu, 24 Dec 2026 05:53:56 GMT</lastBuildDate>
+  <item>
+    <title>[npm] axios: GHSA-6746-99mh-37fc</title>
+    <link>https://osv.dev/vulnerability/GHSA-6746-99mh-37fc</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-6746-99mh-37fc</guid>
+    <pubDate>Tue, 22 Dec 2026 18:38:17 GMT</pubDate>
+    <description>axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup</description>
+  </item>
+  <item>
+    <title>[npm] vite: GHSA-p4f5-76q4-ffq7</title>
+    <link>https://osv.dev/vulnerability/GHSA-p4f5-76q4-ffq7</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-p4f5-76q4-ffq7</guid>
+    <pubDate>Wed, 16 Dec 2026 17:26:37 GMT</pubDate>
+    <description>Vite: Network-exposed development server permits remote code execution</description>
+  </item>
+  <item>
+    <title>[Go] golang.org/x/net: GO-2026-7051</title>
+    <link>https://osv.dev/vulnerability/GO-2026-7051</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GO-2026-7051</guid>
+    <pubDate>Tue, 08 Dec 2026 23:02:11 GMT</pubDate>
+    <description>Excessive CPU consumption in IDNA processing in net/http</description>
+  </item>
+  <item>
+    <title>[Go] golang.org/x/net: GO-2026-7052</title>
+    <link>https://osv.dev/vulnerability/GO-2026-7052</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GO-2026-7052</guid>
+    <pubDate>Tue, 08 Dec 2026 23:02:11 GMT</pubDate>
+    <description>Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil</description>
+  </item>
+  <item>
+    <title>[npm] axios: GHSA-26pv-57r2-4g6r</title>
+    <link>https://osv.dev/vulnerability/GHSA-26pv-57r2-4g6r</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-26pv-57r2-4g6r</guid>
+    <pubDate>Fri, 04 Dec 2026 03:30:59 GMT</pubDate>
+    <description>Axios: allowAbsoluteUrls bypass can redirect requests from a slash-only baseURL</description>
+  </item>
+  <item>
+    <title>[PyPI] django: GHSA-6v66-qxmf-99r3</title>
+    <link>https://osv.dev/vulnerability/GHSA-6v66-qxmf-99r3</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-6v66-qxmf-99r3</guid>
+    <pubDate>Wed, 02 Dec 2026 15:32:19 GMT</pubDate>
+    <description>Django cache poisoning via incorrect normalization of dot-segment request paths</description>
+  </item>
+  <item>
+    <title>[PyPI] django: GHSA-hp5x-9rj6-742r</title>
+    <link>https://osv.dev/vulnerability/GHSA-hp5x-9rj6-742r</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-hp5x-9rj6-742r</guid>
+    <pubDate>Wed, 02 Dec 2026 15:32:19 GMT</pubDate>
+    <description>Django’s OGRGeometry.wkb allocates an undersized buffer for geometries larger than 4 GB</description>
+  </item>
+  <item>
+    <title>[PyPI] django: GHSA-2q44-jvmf-fqjp</title>
+    <link>https://osv.dev/vulnerability/GHSA-2q44-jvmf-fqjp</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-2q44-jvmf-fqjp</guid>
+    <pubDate>Wed, 02 Dec 2026 15:32:18 GMT</pubDate>
+    <description>Django’s truncatechars_html and Truncator.chars() are vulnerable to cross-site scripting in HTML attributes</description>
+  </item>
+  <item>
+    <title>[npm] vite: GHSA-qppr-rxr4-jjq2</title>
+    <link>https://osv.dev/vulnerability/GHSA-qppr-rxr4-jjq2</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-qppr-rxr4-jjq2</guid>
+    <pubDate>Tue, 01 Dec 2026 19:02:48 GMT</pubDate>
+    <description>Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker`</description>
+  </item>
+  <item>
+    <title>[npm] next: GHSA-f3mh-rxg3-f5g2</title>
+    <link>https://osv.dev/vulnerability/GHSA-f3mh-rxg3-f5g2</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-f3mh-rxg3-f5g2</guid>
+    <pubDate>Thu, 19 Nov 2026 22:23:21 GMT</pubDate>
+    <description>Next.js: HttpOnly cookie exposure through internal response header on Next.js Edge runtime routes</description>
+  </item>
+  <item>
+    <title>[npm] next: GHSA-7qx7-33qx-rqx2</title>
+    <link>https://osv.dev/vulnerability/GHSA-7qx7-33qx-rqx2</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-7qx7-33qx-rqx2</guid>
+    <pubDate>Thu, 19 Nov 2026 22:23:06 GMT</pubDate>
+    <description>Next.js: SVG rejection bypass in the image optimization</description>
+  </item>
+  <item>
+    <title>[npm] next: GHSA-pc58-hwjq-p385</title>
+    <link>https://osv.dev/vulnerability/GHSA-pc58-hwjq-p385</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-pc58-hwjq-p385</guid>
+    <pubDate>Thu, 19 Nov 2026 22:20:34 GMT</pubDate>
+    <description>Next.js: Cross-client response injection and disclosure in self-hosted Next.js applications forwarding fetched responses</description>
+  </item>
+  <item>
+    <title>[npm] vite: GHSA-8g5g-mxqh-grgj</title>
+    <link>https://osv.dev/vulnerability/GHSA-8g5g-mxqh-grgj</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-8g5g-mxqh-grgj</guid>
+    <pubDate>Thu, 29 Oct 2026 16:39:56 GMT</pubDate>
+    <description>Vite: `server.fs.deny` bypassed with queries</description>
+  </item>
+  <item>
+    <title>[Go] golang.org/x/net: GO-2026-6860</title>
+    <link>https://osv.dev/vulnerability/GO-2026-6860</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GO-2026-6860</guid>
+    <pubDate>Tue, 27 Oct 2026 21:16:18 GMT</pubDate>
+    <description>Avoid quadratic complexity when coalescing text nodes in html in golang.org/x/net</description>
+  </item>
+  <item>
+    <title>[crates.io] tokio: GHSA-5wjr-9356-4wc8</title>
+    <link>https://osv.dev/vulnerability/GHSA-5wjr-9356-4wc8</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-5wjr-9356-4wc8</guid>
+    <pubDate>Fri, 23 Oct 2026 20:54:00 GMT</pubDate>
+    <description>Tokio: Race condition in `tokio::time::Interval`</description>
+  </item>
+  <item>
+    <title>[crates.io] tokio: RUSTSEC-2026-0384</title>
+    <link>https://osv.dev/vulnerability/RUSTSEC-2026-0384</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/RUSTSEC-2026-0384</guid>
+    <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
+    <description>Race condition in `tokio::time::Interval` on Tokio v1.54.0</description>
+  </item>
+  <item>
+    <title>[crates.io] tokio: RUSTSEC-2026-0386</title>
+    <link>https://osv.dev/vulnerability/RUSTSEC-2026-0386</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/RUSTSEC-2026-0386</guid>
+    <pubDate>Tue, 13 Oct 2026 12:00:00 GMT</pubDate>
+    <description>`AsyncFd::new` and related constructors violate I/O safety</description>
+  </item>
+  <item>
+    <title>[PyPI] urllib3: PYSEC-2026-4176</title>
+    <link>https://osv.dev/vulnerability/PYSEC-2026-4176</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/PYSEC-2026-4176</guid>
+    <pubDate>Thu, 01 Oct 2026 16:38:41 GMT</pubDate>
+    <description>urllib3: Chunked Deflate streaming can enter an infinite loop</description>
+  </item>
+  <item>
+    <title>[PyPI] urllib3: PYSEC-2026-4177</title>
+    <link>https://osv.dev/vulnerability/PYSEC-2026-4177</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/PYSEC-2026-4177</guid>
+    <pubDate>Thu, 01 Oct 2026 16:38:41 GMT</pubDate>
+    <description>urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory</description>
+  </item>
+  <item>
+    <title>[PyPI] urllib3: PYSEC-2026-4175</title>
+    <link>https://osv.dev/vulnerability/PYSEC-2026-4175</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/PYSEC-2026-4175</guid>
+    <pubDate>Thu, 01 Oct 2026 16:38:40 GMT</pubDate>
+    <description>urllib3: HTTPS proxy TLS configuration may be ignored or overridden</description>
+  </item>
+  <item>
+    <title>[npm] axios: GHSA-j8rh-479h-cp32</title>
+    <link>https://osv.dev/vulnerability/GHSA-j8rh-479h-cp32</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-j8rh-479h-cp32</guid>
+    <pubDate>Wed, 30 Sep 2026 15:35:14 GMT</pubDate>
+    <description>Axios: Header Injection via Inherited headers After Minimal Interceptor</description>
+  </item>
+  <item>
+    <title>[Go] golang.org/x/crypto: GO-2026-6354</title>
+    <link>https://osv.dev/vulnerability/GO-2026-6354</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GO-2026-6354</guid>
+    <pubDate>Wed, 02 Sep 2026 19:12:04 GMT</pubDate>
+    <description>Prevent DoS on deadlocked undecided channel in golang.org/x/crypto/ssh</description>
+  </item>
+  <item>
+    <title>[Go] golang.org/x/crypto: GO-2026-6355</title>
+    <link>https://osv.dev/vulnerability/GO-2026-6355</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GO-2026-6355</guid>
+    <pubDate>Wed, 02 Sep 2026 19:12:04 GMT</pubDate>
+    <description>Prevent DoS on deadlocked established channel in golang.org/x/crypto/ssh</description>
+  </item>
+  <item>
+    <title>[Go] golang.org/x/crypto: GO-2026-6303</title>
+    <link>https://osv.dev/vulnerability/GO-2026-6303</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GO-2026-6303</guid>
+    <pubDate>Fri, 28 Aug 2026 14:47:45 GMT</pubDate>
+    <description>Source-address critical option not enforced for non-public-key auth callbacks in golang.org/x/crypto/ssh</description>
+  </item>
+  <item>
+    <title>[PyPI] cryptography: PYSEC-2026-3554</title>
+    <link>https://osv.dev/vulnerability/PYSEC-2026-3554</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/PYSEC-2026-3554</guid>
+    <pubDate>Tue, 04 Aug 2026 11:34:48 GMT</pubDate>
+    <description>python-cryptography verifier accepts wildcard DNS names allowing escape from permittedSubtrees</description>
+  </item>
+  <item>
+    <title>[PyPI] cryptography: PYSEC-2026-3553</title>
+    <link>https://osv.dev/vulnerability/PYSEC-2026-3553</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/PYSEC-2026-3553</guid>
+    <pubDate>Tue, 04 Aug 2026 11:34:47 GMT</pubDate>
+    <description>python-cryptography: Duplicate self-signed intermediates can cause exponential path-building</description>
+  </item>
+  <item>
+    <title>[PyPI] cryptography: PYSEC-2026-3552</title>
+    <link>https://osv.dev/vulnerability/PYSEC-2026-3552</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/PYSEC-2026-3552</guid>
+    <pubDate>Tue, 04 Aug 2026 11:34:47 GMT</pubDate>
+    <description>cryptography: PKCS#7 EnvelopedData decryption exposes a Bleichenbacher oracle through distinguishable errors and timing</description>
+  </item>
+  <item>
+    <title>[PyPI] requests: PYSEC-2026-1872</title>
+    <link>https://osv.dev/vulnerability/PYSEC-2026-1872</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/PYSEC-2026-1872</guid>
+    <pubDate>Tue, 07 Jul 2026 16:02:54 GMT</pubDate>
+    <description>Requests vulnerable to .netrc credentials leak via malicious URLs</description>
+  </item>
+  <item>
+    <title>[PyPI] requests: PYSEC-2026-1873</title>
+    <link>https://osv.dev/vulnerability/PYSEC-2026-1873</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/PYSEC-2026-1873</guid>
+    <pubDate>Tue, 07 Jul 2026 11:45:42 GMT</pubDate>
+    <description>Requests `Session` object does not verify requests after making first request with verify=False</description>
+  </item>
+  <item>
+    <title>[crates.io] openssl: GHSA-phqj-4mhp-q6mq</title>
+    <link>https://osv.dev/vulnerability/GHSA-phqj-4mhp-q6mq</link>
+    <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-phqj-4mhp-q6mq</guid>
+    <pubDate>Tue, 19 May 2026 19:50:11 GMT</pubDate>
+    <description>rust-openssl: Potential out-of-bounds write in `CipherCtxRef::cipher_update_inplace` for AES-KW-PAD ciphers</description>
+  </item>
+</channel>
+</rss>

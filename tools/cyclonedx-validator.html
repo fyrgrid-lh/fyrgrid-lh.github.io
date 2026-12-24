@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Free CycloneDX 1.6 SBOM Validator &amp; License Checker — Fyrgrid</title>
+  <meta name="description" content="Validate CycloneDX 1.6 JSON SBOMs locally in your browser. Checks required fields, missing Package URLs (purls), and flags restrictive GPL/AGPL/SSPL licenses." />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Fyrgrid CycloneDX 1.6 SBOM Validator","applicationCategory":"DeveloperApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="../">FYRGRID</a>
+      <nav>
+        <a href="../">Home</a>
+        <a href="sbom-diff.html">SBOM Diff</a>
+        <a href="jira-jql-linter.html">Jira JQL Linter</a>
+        <a href="../advisories/">Daily OSV Feed</a>
+        <a href="https://github.com/fyrgrid-lh/sbom-watch" rel="noopener noreferrer">GitHub Action</a>
+      </nav>
+    </header>
+
+    <span class="tag">100% Client-Side · Zero Uploads</span>
+    <h1>CycloneDX 1.6 SBOM Validator &amp; License Risk Checker</h1>
+    <p class="lead">Paste any CycloneDX JSON SBOM to verify structure, detect missing <code>purl</code> identifiers that break CVE scanners, and flag restrictive copyleft licenses (GPL, AGPL, SSPL).</p>
+
+    <section class="tool">
+      <textarea id="bomInput" placeholder='{"bomFormat":"CycloneDX","specVersion":"1.6","version":1,"components":[{"type":"library","name":"lodash","version":"4.17.21","purl":"pkg:npm/lodash@4.17.21","licenses":[{"license":{"id":"MIT"}}]}]}'></textarea>
+      <div class="controls">
+        <button class="btn" id="valBtn">Validate SBOM</button>
+      </div>
+      <div id="out"></div>
+    </section>
+
+    <div class="cta-strip">
+      <div>
+        <strong>Automate SBOM generation &amp; post-release CVE alerts in GitHub Actions</strong>
+        <div style="color:var(--muted);font-size:.9rem">Drop <code>fyrgrid-lh/sbom-watch@v1</code> into any repo — 100% free for PR diffs.</div>
+      </div>
+      <a class="btn" href="https://github.com/fyrgrid-lh/sbom-watch" rel="noopener noreferrer">View on GitHub &rarr;</a>
+    </div>
+
+    <footer>
+      <span>&copy; 2026 Fyrgrid · Zero tracking cookies</span>
+      <span><a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></span>
+    </footer>
+  </div>
+  <script src="../assets/sbom-core.js"></script>
+  <script>
+    document.getElementById('valBtn').addEventListener('click', () => {
+      const res = FyrgridCore.validateCycloneDx(document.getElementById('bomInput').value);
+      const badge = res.valid ? '<span class="pill pill-ok">VALID CYCLONEDX</span>' : '<span class="pill pill-bad">INVALID</span>';
+      let html = `<p>${badge} Spec: <code>${FyrgridCore.esc(res.specVersion)}</code> · Components: <strong>${res.components.length}</strong> · Restrictive licenses: <strong>${res.restrictive.length}</strong></p>`;
+      if (res.errors.length) html += '<ul>' + res.errors.map(e => `<li style="color:#ef4444">${FyrgridCore.esc(e)}</li>`).join('') + '</ul>';
+      if (res.warnings.length) html += '<ul>' + res.warnings.map(w => `<li style="color:#f59e0b">${FyrgridCore.esc(w)}</li>`).join('') + '</ul>';
+      if (res.restrictive.length) {
+        html += '<table><thead><tr><th>Package</th><th>Version</th><th>Flagged License</th></tr></thead><tbody>' +
+          res.restrictive.map(r => `<tr><td><code>${FyrgridCore.esc(r.name)}</code></td><td>${FyrgridCore.esc(r.version)}</td><td><span class="pill pill-warn">${FyrgridCore.esc(r.license)}</span></td></tr>`).join('') +
+          '</tbody></table>';
+      }
+      document.getElementById('out').innerHTML = html;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Free CycloneDX SBOM Diff Tool (Baseline vs Release) — Fyrgrid</title>
+  <meta name="description" content="Compare two CycloneDX JSON SBOMs locally in your browser to see added, updated, and removed dependencies — with 1-click Markdown Pull Request summary export." />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Fyrgrid SBOM Diff Tool","applicationCategory":"DeveloperApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="../">FYRGRID</a>
+      <nav>
+        <a href="../">Home</a>
+        <a href="cyclonedx-validator.html">SBOM Validator</a>
+        <a href="jira-jql-linter.html">Jira JQL Linter</a>
+        <a href="../advisories/">Daily OSV Feed</a>
+        <a href="https://github.com/fyrgrid-lh/sbom-watch" rel="noopener noreferrer">GitHub Action</a>
+      </nav>
+    </header>
+
+    <span class="tag">100% Client-Side · Instant PR Table</span>
+    <h1>CycloneDX SBOM Diff Tool</h1>
+    <p class="lead">Compare a baseline release SBOM against a new candidate SBOM to spot added, upgraded, or removed packages immediately.</p>
+
+    <section class="tool">
+      <div class="two-col">
+        <div>
+          <label><strong>Baseline SBOM (JSON)</strong></label>
+          <textarea id="baseBom" placeholder="Paste baseline CycloneDX JSON..."></textarea>
+        </div>
+        <div>
+          <label><strong>New Release SBOM (JSON)</strong></label>
+          <textarea id="nextBom" placeholder="Paste new CycloneDX JSON..."></textarea>
+        </div>
+      </div>
+      <div class="controls">
+        <button class="btn" id="diffBtn">Compare SBOMs</button>
+        <button class="btn sec" id="copyMdBtn" disabled>Copy Markdown Diff</button>
+      </div>
+      <div id="out"></div>
+    </section>
+
+    <div class="cta-strip">
+      <div>
+        <strong>Want automatic SBOM diffs posted on every Pull Request?</strong>
+        <div style="color:var(--muted);font-size:.9rem">Use <code>fyrgrid-lh/sbom-watch@v1</code> on GitHub Actions at $0.</div>
+      </div>
+      <a class="btn" href="https://github.com/fyrgrid-lh/sbom-watch" rel="noopener noreferrer">Get GitHub Action &rarr;</a>
+    </div>
+
+    <footer>
+      <span>&copy; 2026 Fyrgrid · Zero tracking cookies</span>
+      <span><a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></span>
+    </footer>
+  </div>
+  <script src="../assets/sbom-core.js"></script>
+  <script>
+    let lastMd = '';
+    document.getElementById('diffBtn').addEventListener('click', () => {
+      try {
+        const d = FyrgridCore.diffCycloneDx(document.getElementById('baseBom').value, document.getElementById('nextBom').value);
+        lastMd = `**SBOM Diff:** +${d.added.length} added · ~${d.updated.length} updated · -${d.removed.length} removed\n\n` +
+          d.added.map(c => `- **ADDED** \`${c.name}@${c.version}\``).join('\n') + '\n' +
+          d.updated.map(u => `- **UPDATED** \`${u.name}\`: ${u.from} -> ${u.to}`).join('\n') + '\n' +
+          d.removed.map(c => `- **REMOVED** \`${c.name}@${c.version}\``).join('\n');
+        document.getElementById('copyMdBtn').disabled = false;
+        document.getElementById('out').innerHTML =
+          `<p><span class="pill pill-ok">+${d.added.length} Added</span> <span class="pill pill-warn">~${d.updated.length} Updated</span> <span class="pill pill-bad">-${d.removed.length} Removed</span></p>` +
+          `<pre style="background:#020617;padding:1rem;border-radius:8px;overflow:auto">${FyrgridCore.esc(lastMd)}</pre>`;
+      } catch (e) {
+        document.getElementById('out').innerHTML = `<p style="color:#ef4444">Error: ${FyrgridCore.esc(e.message)}</p>`;
+      }
+    });
+    document.getElementById('copyMdBtn').addEventListener('click', () => {
+      if (lastMd) navigator.clipboard.writeText(lastMd);
+    });
+  </script>
+</body>
+</html>

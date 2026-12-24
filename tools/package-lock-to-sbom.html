@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>npm package-lock.json to CycloneDX 1.6 SBOM &amp; OSV CVE Scanner — Fyrgrid</title>
+  <meta name="description" content="Convert npm package-lock.json to CycloneDX 1.6 JSON SBOM locally in your browser and scan dependencies against OSV.dev vulnerabilities for free." />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"npm package-lock.json to CycloneDX 1.6 Converter","applicationCategory":"DeveloperApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="../">FYRGRID</a>
+      <nav>
+        <a href="../">Home</a>
+        <a href="cyclonedx-validator.html">Validator</a>
+        <a href="sbom-diff.html">SBOM Diff</a>
+        <a href="requirements-to-sbom.html">Python</a>
+        <a href="go-mod-to-sbom.html">Go</a>
+        <a href="../advisories/">Daily OSV Feed</a>
+      </nav>
+    </header>
+    <span class="tag">Node.js / npm · 100% Browser-Side</span>
+    <h1>npm <code>package-lock.json</code> &rarr; CycloneDX 1.6 SBOM &amp; OSV Scanner</h1>
+    <p class="lead">Generate a clean CycloneDX 1.6 SBOM from any npm v2/v3 <code>package-lock.json</code> and check all packages against OSV.dev without uploading your lockfile to any server.</p>
+    <section class="tool">
+      <textarea id="input" placeholder='{"packages":{"node_modules/lodash":{"version":"4.17.20","license":"MIT"}}}'></textarea>
+      <div class="controls">
+        <button class="btn" id="scanBtn">Convert &amp; Scan OSV.dev</button>
+        <button class="btn sec" id="dlBtn" disabled>Download sbom.cdx.json</button>
+      </div>
+      <div id="status" style="color:var(--muted);font-size:.9rem"></div>
+      <div id="out"></div>
+    </section>
+    <div class="cta-strip">
+      <div><strong>Run this automatically on every PR &amp; watch shipped releases daily</strong><div style="color:var(--muted);font-size:.9rem">Use <code>fyrgrid-lh/sbom-watch@v1</code> on GitHub Actions.</div></div>
+      <a class="btn" href="https://github.com/fyrgrid-lh/sbom-watch" rel="noopener noreferrer">Get GitHub Action &rarr;</a>
+    </div>
+    <footer><span>&copy; 2026 Fyrgrid</span><span><a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></span></footer>
+  </div>
+  <script src="../assets/sbom-core.js"></script>
+  <script>
+    let bom = null;
+    document.getElementById('scanBtn').addEventListener('click', async () => {
+      const st = document.getElementById('status'), out = document.getElementById('out');
+      try {
+        const deps = FyrgridCore.parseDeps('npm', document.getElementById('input').value);
+        bom = FyrgridCore.buildCycloneDx(deps, 'Fyrgrid npm SBOM Converter');
+        document.getElementById('dlBtn').disabled = !deps.length;
+        st.textContent = `Parsed ${deps.length} npm packages. Scanning OSV.dev...`;
+        const matches = await FyrgridCore.scanOsv(deps);
+        st.textContent = `Done: ${deps.length} packages · ${matches.length} OSV match(es).`;
+        out.innerHTML = matches.length
+          ? '<table><thead><tr><th>Advisory</th><th>Package</th><th>Version</th></tr></thead><tbody>' +
+            matches.map(m => `<tr><td><a target="_blank" rel="noopener noreferrer" href="https://osv.dev/vulnerability/${encodeURIComponent(m.id)}">${FyrgridCore.esc(m.id)}</a></td><td><code>${FyrgridCore.esc(m.dep.name)}</code></td><td>${FyrgridCore.esc(m.dep.version)}</td></tr>`).join('') + '</tbody></table>'
+          : '<p><span class="pill pill-ok">CLEAN</span> No known OSV advisories matched.</p>';
+      } catch (e) { st.textContent = 'Error: ' + e.message; }
+    });
+    document.getElementById('dlBtn').addEventListener('click', () => bom && FyrgridCore.downloadJson(bom, 'npm-sbom.cdx.json'));
+  </script>
+</body>
+</html>

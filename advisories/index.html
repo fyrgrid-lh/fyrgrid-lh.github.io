@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Daily Open-Source CVE &amp; OSV.dev Advisory Digest — Fyrgrid</title>
+  <meta name="description" content="Automated daily OSV.dev security advisory digest across npm, PyPI, Go, and Rust (Cargo) ecosystems with RSS feed." />
+  <link rel="alternate" type="application/rss+xml" title="Fyrgrid Daily OSV Advisory Feed" href="../rss.xml" />
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="../">FYRGRID</a>
+      <nav>
+        <a href="../">Home</a>
+        <a href="../tools/cyclonedx-validator.html">Validator</a>
+        <a href="../tools/sbom-diff.html">SBOM Diff</a>
+        <a href="../tools/jira-jql-linter.html">Jira JQL Linter</a>
+        <a href="../rss.xml">RSS Feed</a>
+      </nav>
+    </header>
+    <span class="tag">Updated Automatically Daily · OSV.dev Live Data</span>
+    <h1>Daily Open-Source Security Advisory Digest</h1>
+    <p class="lead">Latest published advisories across core npm, PyPI, Go, and Rust dependencies. Last refreshed: <code>2026-12-24T05:53:56.924Z</code> · <a href="../rss.xml">Subscribe via RSS</a>.</p>
+    <section class="tool">
+      <table>
+        <thead><tr><th>Published</th><th>Ecosystem</th><th>Package</th><th>Advisory</th><th>Summary</th></tr></thead>
+        <tbody><tr>
+      <td><code>2026-12-22</code></td>
+      <td><span class="tag">npm</span></td>
+      <td><code>axios</code></td>
+      <td><a href="https://osv.dev/vulnerability/GHSA-6746-99mh-37fc" rel="noopener noreferrer" target="_blank">GHSA-6746-99mh-37fc</a></td>
+      <td>axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup</td>
+    </tr>
+<tr>
+      <td><code>2026-12-16</code></td>
+      <td><span class="tag">npm</span></td>
+      <td><code>vite</code></td>
+      <td><a href="https://osv.dev/vulnerability/GHSA-p4f5-76q4-ffq7" rel="noopener noreferrer" target="_blank">GHSA-p4f5-76q4-ffq7</a></td>
+      <td>Vite: Network-exposed development server permits remote code execution</td>
+    </tr>
+<tr>
+      <td><code>2026-12-08</code></td>
+      <td><span class="tag">Go</span></td>
+      <td><code>golang.org/x/net</code></td>
+      <td><a href="https://osv.dev/vulnerability/GO-2026-7051" rel="noopener noreferrer" target="_blank">GO-2026-7051</a></td>
+      <td>Excessive CPU consumption in IDNA processing in net/http</td>
+    </tr>
+<tr>
+      <td><code>2026-12-08</code></td>
+      <td><span class="tag">Go</span></td>
+      <td><code>golang.org/x/net</code></td>
+      <td><a href="https://osv.dev/vulnerability/GO-2026-7052" rel="noopener noreferrer" target="_blank">GO-2026-7052</a></td>
+      <td>Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil</td>
+    </tr>
+<tr>
+      <td><code>2026-12-04</code></td>
+      <td><span class="tag">npm</span></td>
+      <td><code>axios</code></td>
+      <td><a href="https://osv.dev/vulnerability/GHSA-26pv-57r2-4g6r" rel="noopener noreferrer" target="_blank">GHSA-26pv-57r2-4g6r</a></td>
+      <td>Axios: allowAbsoluteUrls bypass can redirect requests from a slash-only baseURL</td>
+    </tr>
+<tr>
+      <td><code>2026-12-02</code></td>
+      <td><span class="tag">PyPI</span></td>
+      <td><code>django</code></td>
+      <td><a href="https://osv.dev/vulnerability/GHSA-6v66-qxmf-99r3" rel="noopener noreferrer" target="_blank">GHSA-6v66-qxmf-99r3</a></td>
+      <td>Django cache poisoning via incorrect normalization of dot-segment request paths</td>
+    </tr>
+<tr>
+      <td><code>2026-12-02</code></td>
+      <td><span class="tag">PyPI</span></td>
+      <td><code>django</code></td>
+      <td><a href="https://osv.dev/vulnerability/GHSA-hp5x-9rj6-742r" rel="noopener noreferrer" target="_blank">GHSA-hp5x-9rj6-742r</a></td>
+      <td>Django’s OGRGeometry.wkb allocates an undersized buffer for geometries larger than 4 GB</td>
+    </tr>
+<tr>
+      <td><code>2026-12-02</code></td>
+      <td><span class="tag">PyPI</span></td>
+      <td><code>django</code></td>
+      <td><a href="https://osv.dev/vulnerability/GHSA-2q44-jvmf-fqjp" rel="noopener noreferrer" target="_blank">GHSA-2q44-jvmf-fqjp</a></td>
+      <td>Django’s truncatechars_html and Truncator.chars() are vulnerable to cross-site scripting in HTML attributes</td>
+    </tr>
+<tr>
+      <td><code>2026-12-01</code></td>
+      <td><span class="tag">npm</span></td>
+      <td><code>vite</code></td>
+      <td><a href="https://osv.dev/vulnerability/GHSA-qppr-rxr4-jjq2" rel="noopener noreferrer" target="_blank">GHSA-qppr-rxr4-jjq2</a></td>
+      <td>Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker`</td>
+    </tr>
+<tr>
+      <td><code>2026-11-19</code></td>
+      <td><span class="tag">npm</span></td>
+      <td><code>next</code></td>
+      <td><a href="https://osv.dev/vulnerability/GHSA-f3mh-rxg3-f5g2" rel="noopener noreferrer" target="_blank">GHSA-f3mh-rxg3-f5g2</a></td>
+      <td>Next.js: HttpOnly cookie exposure through internal response header on Next.js Edge runtime routes</td>
+    </tr>
+<tr>
+      <td><code>2026-11-19</code></td>
+      <td><span class="tag">npm</span></td>
+      <td><code>next</code></td>
+      <td><a href="https://osv.dev/vulnerability/GHSA-7qx7-33qx-rqx2" rel="noopener noreferrer" target="_blank">GHSA-7qx7-33qx-rqx2</a></td>
+      <td>Next.js: SVG rejection bypass in the image optimization</td>
+    </tr>
+<tr>
+      <td><code>2026-11-19</code></td>
+      <td><span class="tag">npm</span></td>
+      <td><code>next</code></td>
+      <td><a href="https://osv.dev/vulnerability/GHSA-pc58-hwjq-p385" rel="noopener noreferrer" target="_blank">GHSA-pc58-hwjq-p385</a></td>
+      <td>Next.js: Cross-client response injection and disclosure in self-hosted Next.js applications forwarding fetched responses</td>
+    </tr>
+<tr>
+      <td><code>2026-10-29</code></td>
+      <td><span class="tag">npm</span></td>
+      <td><code>vite</code></td>
+      <td><a href="https://osv.dev/vulnerability/GHSA-8g5g-mxqh-grgj" rel="noopener noreferrer" target="_blank">GHSA-8g5g-mxqh-grgj</a></td>
+      <td>Vite: `server.fs.deny` bypassed with queries</td>
+    </tr>
+<tr>
+      <td><code>2026-10-27</code></td>
+      <td><span class="tag">Go</span></td>
+      <td><code>golang.org/x/net</code></td>
+      <td><a href="https://osv.dev/vulnerability/GO-2026-6860" rel="noopener noreferrer" target="_blank">GO-2026-6860</a></td>
+      <td>Avoid quadratic complexity when coalescing text nodes in html in golang.org/x/net</td>
+    </tr>
+<tr>
+      <td><code>2026-10-23</code></td>
+      <td><span class="tag">crates.io</span></td>
+      <td><code>tokio</code></td>
+      <td><a href="https://osv.dev/vulnerability/GHSA-5wjr-9356-4wc8" rel="noopener noreferrer" target="_blank">GHSA-5wjr-9356-4wc8</a></td>
+      <td>Tokio: Race condition in `tokio::time::Interval`</td>
+    </tr>
+<tr>
+      <td><code>2026-10-21</code></td>
+      <td><span class="tag">crates.io</span></td>
+      <td><code>tokio</code></td>
+      <td><a href="https://osv.dev/vulnerability/RUSTSEC-2026-0384" rel="noopener noreferrer" target="_blank">RUSTSEC-2026-0384</a></td>
+      <td>Race condition in `tokio::time::Interval` on Tokio v1.54.0</td>
+    </tr>
+<tr>
+      <td><code>2026-10-13</code></td>
+      <td><span class="tag">crates.io</span></td>
+      <td><code>tokio</code></td>
+      <td><a href="https://osv.dev/vulnerability/RUSTSEC-2026-0386" rel="noopener noreferrer" target="_blank">RUSTSEC-2026-0386</a></td>
+      <td>`AsyncFd::new` and related constructors violate I/O safety</td>
+    </tr>
+<tr>
+      <td><code>2026-10-01</code></td>
+      <td><span class="tag">PyPI</span></td>
+      <td><code>urllib3</code></td>
+      <td><a href="https://osv.dev/vulnerability/PYSEC-2026-4176" rel="noopener noreferrer" target="_blank">PYSEC-2026-4176</a></td>
+      <td>urllib3: Chunked Deflate streaming can enter an infinite loop</td>
+    </tr>
+<tr>
+      <td><code>2026-10-01</code></td>
+      <td><span class="tag">PyPI</span></td>
+      <td><code>urllib3</code></td>
+      <td><a href="https://osv.dev/vulnerability/PYSEC-2026-4177" rel="noopener noreferrer" target="_blank">PYSEC-2026-4177</a></td>
+      <td>urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory</td>
+    </tr>
+<tr>
+      <td><code>2026-10-01</code></td>
+      <td><span class="tag">PyPI</span></td>
+      <td><code>urllib3</code></td>
+      <td><a href="https://osv.dev/vulnerability/PYSEC-2026-4175" rel="noopener noreferrer" target="_blank">PYSEC-2026-4175</a></td>
+      <td>urllib3: HTTPS proxy TLS configuration may be ignored or overridden</td>
+    </tr>
+<tr>
+      <td><code>2026-09-30</code></td>
+      <td><span class="tag">npm</span></td>
+      <td><code>axios</code></td>
+      <td><a href="https://osv.dev/vulnerability/GHSA-j8rh-479h-cp32" rel="noopener noreferrer" target="_blank">GHSA-j8rh-479h-cp32</a></td>
+      <td>Axios: Header Injection via Inherited headers After Minimal Interceptor</td>
+    </tr>
+<tr>
+      <td><code>2026-09-02</code></td>
+      <td><span class="tag">Go</span></td>
+      <td><code>golang.org/x/crypto</code></td>
+      <td><a href="https://osv.dev/vulnerability/GO-2026-6354" rel="noopener noreferrer" target="_blank">GO-2026-6354</a></td>
+      <td>Prevent DoS on deadlocked undecided channel in golang.org/x/crypto/ssh</td>
+    </tr>
+<tr>
+      <td><code>2026-09-02</code></td>
+      <td><span class="tag">Go</span></td>
+      <td><code>golang.org/x/crypto</code></td>
+      <td><a href="https://osv.dev/vulnerability/GO-2026-6355" rel="noopener noreferrer" target="_blank">GO-2026-6355</a></td>
+      <td>Prevent DoS on deadlocked established channel in golang.org/x/crypto/ssh</td>
+    </tr>
+<tr>
+      <td><code>2026-08-28</code></td>
+      <td><span class="tag">Go</span></td>
+      <td><code>golang.org/x/crypto</code></td>
+      <td><a href="https://osv.dev/vulnerability/GO-2026-6303" rel="noopener noreferrer" target="_blank">GO-2026-6303</a></td>
+      <td>Source-address critical option not enforced for non-public-key auth callbacks in golang.org/x/crypto/ssh</td>
+    </tr>
+<tr>
+      <td><code>2026-08-04</code></td>
+      <td><span class="tag">PyPI</span></td>
+      <td><code>cryptography</code></td>
+      <td><a href="https://osv.dev/vulnerability/PYSEC-2026-3554" rel="noopener noreferrer" target="_blank">PYSEC-2026-3554</a></td>
+      <td>python-cryptography verifier accepts wildcard DNS names allowing escape from permittedSubtrees</td>
+    </tr>
+<tr>
+      <td><code>2026-08-04</code></td>
+      <td><span class="tag">PyPI</span></td>
+      <td><code>cryptography</code></td>
+      <td><a href="https://osv.dev/vulnerability/PYSEC-2026-3553" rel="noopener noreferrer" target="_blank">PYSEC-2026-3553</a></td>
+      <td>python-cryptography: Duplicate self-signed intermediates can cause exponential path-building</td>
+    </tr>
+<tr>
+      <td><code>2026-08-04</code></td>
+      <td><span class="tag">PyPI</span></td>
+      <td><code>cryptography</code></td>
+      <td><a href="https://osv.dev/vulnerability/PYSEC-2026-3552" rel="noopener noreferrer" target="_blank">PYSEC-2026-3552</a></td>
+      <td>cryptography: PKCS#7 EnvelopedData decryption exposes a Bleichenbacher oracle through distinguishable errors and timing</td>
+    </tr>
+<tr>
+      <td><code>2026-07-07</code></td>
+      <td><span class="tag">PyPI</span></td>
+      <td><code>requests</code></td>
+      <td><a href="https://osv.dev/vulnerability/PYSEC-2026-1872" rel="noopener noreferrer" target="_blank">PYSEC-2026-1872</a></td>
+      <td>Requests vulnerable to .netrc credentials leak via malicious URLs</td>
+    </tr>
+<tr>
+      <td><code>2026-07-07</code></td>
+      <td><span class="tag">PyPI</span></td>
+      <td><code>requests</code></td>
+      <td><a href="https://osv.dev/vulnerability/PYSEC-2026-1873" rel="noopener noreferrer" target="_blank">PYSEC-2026-1873</a></td>
+      <td>Requests `Session` object does not verify requests after making first request with verify=False</td>
+    </tr>
+<tr>
+      <td><code>2026-05-19</code></td>
+      <td><span class="tag">crates.io</span></td>
+      <td><code>openssl</code></td>
+      <td><a href="https://osv.dev/vulnerability/GHSA-phqj-4mhp-q6mq" rel="noopener noreferrer" target="_blank">GHSA-phqj-4mhp-q6mq</a></td>
+      <td>rust-openssl: Potential out-of-bounds write in `CipherCtxRef::cipher_update_inplace` for AES-KW-PAD ciphers</td>
+    </tr></tbody>
+      </table>
+    </section>
+    <div class="cta-strip">
+      <div><strong>Know automatically if a newly disclosed CVE affects your shipped releases</strong><div style="color:var(--muted);font-size:.9rem">Add <code>fyrgrid-lh/sbom-watch@v1</code> to GitHub Actions — free for PR diffs &amp; 1 watched release.</div></div>
+      <a class="btn" href="https://github.com/fyrgrid-lh/sbom-watch" rel="noopener noreferrer">Automate Alerts &rarr;</a>
+    </div>
+    <footer><span>&copy; 2026 Fyrgrid · Data source: OSV.dev</span><span><a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></span></footer>
+  </div>
+</body>
+</html>

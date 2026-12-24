@@ -38,11 +38,11 @@
     <header>
       <div class="brand">FYRGRID</div>
       <nav>
-        <a href="#inspector">Free SBOM Inspector</a>
-        <a href="#products">Products</a>
+        <a href="#inspector">SBOM Inspector</a>
+        <a href="#tools">Free Tools</a>
+        <a href="advisories/">Daily OSV Feed</a>
         <a href="https://github.com/fyrgrid-lh" rel="noopener noreferrer">GitHub</a>
         <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
       </nav>
     </header>
 
@@ -95,6 +95,30 @@
       <textarea id="input" placeholder="Paste requirements.txt, go.mod, Cargo.lock, or package-lock.json here...&#10;&#10;Example:&#10;requests==2.30.0&#10;flask==3.0.0"></textarea>
       <div id="status" style="margin-top:.75rem;font-size:.9rem;color:var(--muted)"></div>
       <div id="results"></div>
+    </section>
+
+    <section id="tools" style="margin-bottom:2.25rem">
+      <h2 style="margin:0 0 1rem">Free Browser-Side Engineering Utilities</h2>
+      <div class="grid">
+        <a class="card" style="text-decoration:none;color:inherit" href="tools/cyclonedx-validator.html">
+          <div><span class="tag">CycloneDX 1.6</span><h3>SBOM Validator &amp; License Checker</h3><p>Validate JSON schema, detect missing purls, and flag GPL/AGPL/SSPL risks.</p></div>
+        </a>
+        <a class="card" style="text-decoration:none;color:inherit" href="tools/sbom-diff.html">
+          <div><span class="tag">PR Diff</span><h3>Interactive SBOM Diff Tool</h3><p>Compare baseline vs release SBOMs with 1-click Markdown PR summary copy.</p></div>
+        </a>
+        <a class="card" style="text-decoration:none;color:inherit" href="tools/jira-jql-linter.html">
+          <div><span class="tag">Jira Cloud Admin</span><h3>Jira JQL Static Hygiene Linter</h3><p>Catch hardcoded <code>cf[...]</code> IDs, AND/OR precedence traps, and unscoped queries.</p></div>
+        </a>
+        <a class="card" style="text-decoration:none;color:inherit" href="tools/package-lock-to-sbom.html">
+          <div><span class="tag">Node.js</span><h3>npm package-lock.json &rarr; SBOM</h3><p>Convert npm lockfiles to CycloneDX 1.6 &amp; scan OSV.dev locally.</p></div>
+        </a>
+        <a class="card" style="text-decoration:none;color:inherit" href="tools/requirements-to-sbom.html">
+          <div><span class="tag">Python</span><h3>requirements.txt &rarr; SBOM</h3><p>Convert pinned PyPI dependencies to CycloneDX 1.6 &amp; scan OSV.dev.</p></div>
+        </a>
+        <a class="card" style="text-decoration:none;color:inherit" href="tools/go-mod-to-sbom.html">
+          <div><span class="tag">Go</span><h3>go.mod &rarr; SBOM</h3><p>Convert Go modules to CycloneDX 1.6 &amp; scan OSV.dev locally.</p></div>
+        </a>
+      </div>
     </section>
 
     <footer>
