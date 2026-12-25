@@ -3,7 +3,7 @@
   <title>Fyrgrid npm (Node.js) OSV Advisory Feed</title>
   <link>https://fyrgrid-lh.github.io/advisories/npm.html</link>
   <description>Daily npm (Node.js) vulnerability advisories from OSV.dev.</description>
-  <lastBuildDate>Thu, 24 Dec 2026 06:46:54 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 06:41:17 GMT</lastBuildDate>
   <item>
     <title>[npm] axios: GHSA-6746-99mh-37fc</title>
     <link>https://osv.dev/vulnerability/GHSA-6746-99mh-37fc</link>
