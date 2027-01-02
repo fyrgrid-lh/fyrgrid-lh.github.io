@@ -3,7 +3,7 @@
   <title>Fyrgrid PyPI (Python) OSV Advisory Feed</title>
   <link>https://fyrgrid-lh.github.io/advisories/pypi.html</link>
   <description>Daily PyPI (Python) vulnerability advisories from OSV.dev.</description>
-  <lastBuildDate>Fri, 01 Jan 2027 06:45:41 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 06:25:32 GMT</lastBuildDate>
   <item>
     <title>[PyPI] django: GHSA-6v66-qxmf-99r3</title>
     <link>https://osv.dev/vulnerability/GHSA-6v66-qxmf-99r3</link>
